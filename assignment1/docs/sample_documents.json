@@ -1,0 +1,46 @@
+{
+  "customer": {
+    "_id": {
+      "$oid": "6b1e7cfb5e8b0e0ed5450f57"
+    },
+    "customer_id": "C001",
+    "name": "Aarav Sharma",
+    "city": "Delhi",
+    "email": "customer1@example.com"
+  },
+  "product": {
+    "_id": {
+      "$oid": "6b1e7c865e8b0e0ed5450edf"
+    },
+    "product_id": "P001",
+    "product_name": "Headphones",
+    "category": "Electronics",
+    "price": 1499,
+    "stock": 17
+  },
+  "order": {
+    "_id": {
+      "$oid": "6b1e7ca75e8b0e0ed5450ef3"
+    },
+    "order_id": "O001",
+    "customer_id": "C001",
+    "order_date": {
+      "$date": "2026-01-01T00:00:00.000Z"
+    },
+    "items": [
+      {
+        "product_id": "P001",
+        "quantity": 2,
+        "unit_price": 1499
+      },
+      {
+        "product_id": "P008",
+        "quantity": 2,
+        "unit_price": 2499
+      }
+    ],
+    "total_amount": 7996,
+    "status": "Delivered",
+    "payment_method": "UPI"
+  }
+}

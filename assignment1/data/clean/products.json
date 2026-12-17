@@ -1,0 +1,200 @@
+[{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450edf"
+  },
+  "product_id": "P001",
+  "product_name": "Headphones",
+  "category": "Electronics",
+  "price": 1499,
+  "stock": 17
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450ee0"
+  },
+  "product_id": "P002",
+  "product_name": "Keyboard",
+  "category": "Electronics",
+  "price": 899,
+  "stock": 24
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450ee1"
+  },
+  "product_id": "P003",
+  "product_name": "Mouse",
+  "category": "Electronics",
+  "price": 599,
+  "stock": 31
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450ee2"
+  },
+  "product_id": "P004",
+  "product_name": "Speaker",
+  "category": "Electronics",
+  "price": 1999,
+  "stock": 38
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450ee3"
+  },
+  "product_id": "P005",
+  "product_name": "Power Bank",
+  "category": "Electronics",
+  "price": 1299,
+  "stock": 45
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450ee4"
+  },
+  "product_id": "P006",
+  "product_name": "T-Shirt",
+  "category": "Fashion",
+  "price": 499,
+  "stock": 52
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450ee5"
+  },
+  "product_id": "P007",
+  "product_name": "Jeans",
+  "category": "Fashion",
+  "price": 1199,
+  "stock": 59
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450ee6"
+  },
+  "product_id": "P008",
+  "product_name": "Jacket",
+  "category": "Fashion",
+  "price": 2499,
+  "stock": 66
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450ee7"
+  },
+  "product_id": "P009",
+  "product_name": "Shoes",
+  "category": "Fashion",
+  "price": 1799,
+  "stock": 73
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450ee8"
+  },
+  "product_id": "P010",
+  "product_name": "Cap",
+  "category": "Fashion",
+  "price": 299,
+  "stock": 80
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450ee9"
+  },
+  "product_id": "P011",
+  "product_name": "Water Bottle",
+  "category": "Home",
+  "price": 399,
+  "stock": 87
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450eea"
+  },
+  "product_id": "P012",
+  "product_name": "Lunch Box",
+  "category": "Home",
+  "price": 599,
+  "stock": 94
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450eeb"
+  },
+  "product_id": "P013",
+  "product_name": "Table Lamp",
+  "category": "Home",
+  "price": 999,
+  "stock": 11
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450eec"
+  },
+  "product_id": "P014",
+  "product_name": "Bedsheet",
+  "category": "Home",
+  "price": 1299,
+  "stock": 18
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450eed"
+  },
+  "product_id": "P015",
+  "product_name": "Coffee Mug",
+  "category": "Home",
+  "price": 249,
+  "stock": 25
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450eee"
+  },
+  "product_id": "P016",
+  "product_name": "Notebook",
+  "category": "Stationery",
+  "price": 149,
+  "stock": 32
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450eef"
+  },
+  "product_id": "P017",
+  "product_name": "Pen Set",
+  "category": "Stationery",
+  "price": 199,
+  "stock": 39
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450ef0"
+  },
+  "product_id": "P018",
+  "product_name": "Backpack",
+  "category": "Stationery",
+  "price": 899,
+  "stock": 46
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450ef1"
+  },
+  "product_id": "P019",
+  "product_name": "Calculator",
+  "category": "Stationery",
+  "price": 499,
+  "stock": 53
+},
+{
+  "_id": {
+    "$oid": "6b1e7c865e8b0e0ed5450ef2"
+  },
+  "product_id": "P020",
+  "product_name": "Desk Organizer",
+  "category": "Stationery",
+  "price": 349,
+  "stock": 60
+}]

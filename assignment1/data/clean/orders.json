@@ -1,0 +1,2500 @@
+[{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450ef3"
+  },
+  "order_id": "O001",
+  "customer_id": "C001",
+  "order_date": {
+    "$date": "2026-01-01T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P001",
+      "quantity": 2,
+      "unit_price": 1499
+    },
+    {
+      "product_id": "P008",
+      "quantity": 2,
+      "unit_price": 2499
+    }
+  ],
+  "total_amount": 7996,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450ef4"
+  },
+  "order_id": "O002",
+  "customer_id": "C002",
+  "order_date": {
+    "$date": "2026-01-02T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P002",
+      "quantity": 3,
+      "unit_price": 899
+    },
+    {
+      "product_id": "P009",
+      "quantity": 1,
+      "unit_price": 1799
+    }
+  ],
+  "total_amount": 4496,
+  "status": "Delivered",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450ef5"
+  },
+  "order_id": "O003",
+  "customer_id": "C003",
+  "order_date": {
+    "$date": "2026-01-03T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P003",
+      "quantity": 1,
+      "unit_price": 599
+    },
+    {
+      "product_id": "P010",
+      "quantity": 2,
+      "unit_price": 299
+    }
+  ],
+  "total_amount": 1197,
+  "status": "Shipped",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450ef6"
+  },
+  "order_id": "O004",
+  "customer_id": "C004",
+  "order_date": {
+    "$date": "2026-01-04T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P004",
+      "quantity": 2,
+      "unit_price": 1999
+    },
+    {
+      "product_id": "P011",
+      "quantity": 1,
+      "unit_price": 399
+    }
+  ],
+  "total_amount": 4397,
+  "status": "Pending",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450ef7"
+  },
+  "order_id": "O005",
+  "customer_id": "C005",
+  "order_date": {
+    "$date": "2026-01-05T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P005",
+      "quantity": 3,
+      "unit_price": 1299
+    },
+    {
+      "product_id": "P012",
+      "quantity": 2,
+      "unit_price": 599
+    }
+  ],
+  "total_amount": 5095,
+  "status": "Cancelled",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450ef8"
+  },
+  "order_id": "O006",
+  "customer_id": "C006",
+  "order_date": {
+    "$date": "2026-01-06T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P006",
+      "quantity": 1,
+      "unit_price": 499
+    },
+    {
+      "product_id": "P013",
+      "quantity": 1,
+      "unit_price": 999
+    }
+  ],
+  "total_amount": 1498,
+  "status": "Delivered",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450ef9"
+  },
+  "order_id": "O007",
+  "customer_id": "C007",
+  "order_date": {
+    "$date": "2026-01-07T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P007",
+      "quantity": 2,
+      "unit_price": 1199
+    },
+    {
+      "product_id": "P014",
+      "quantity": 2,
+      "unit_price": 1299
+    }
+  ],
+  "total_amount": 4996,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450efa"
+  },
+  "order_id": "O008",
+  "customer_id": "C008",
+  "order_date": {
+    "$date": "2026-01-08T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P008",
+      "quantity": 3,
+      "unit_price": 2499
+    },
+    {
+      "product_id": "P015",
+      "quantity": 1,
+      "unit_price": 249
+    }
+  ],
+  "total_amount": 7746,
+  "status": "Shipped",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450efb"
+  },
+  "order_id": "O009",
+  "customer_id": "C009",
+  "order_date": {
+    "$date": "2026-01-09T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P009",
+      "quantity": 1,
+      "unit_price": 1799
+    },
+    {
+      "product_id": "P016",
+      "quantity": 2,
+      "unit_price": 149
+    }
+  ],
+  "total_amount": 2097,
+  "status": "Pending",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450efc"
+  },
+  "order_id": "O010",
+  "customer_id": "C010",
+  "order_date": {
+    "$date": "2026-01-10T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P010",
+      "quantity": 2,
+      "unit_price": 299
+    },
+    {
+      "product_id": "P017",
+      "quantity": 1,
+      "unit_price": 199
+    }
+  ],
+  "total_amount": 797,
+  "status": "Cancelled",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450efd"
+  },
+  "order_id": "O011",
+  "customer_id": "C011",
+  "order_date": {
+    "$date": "2026-01-11T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P011",
+      "quantity": 3,
+      "unit_price": 399
+    },
+    {
+      "product_id": "P018",
+      "quantity": 2,
+      "unit_price": 899
+    }
+  ],
+  "total_amount": 2995,
+  "status": "Delivered",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450efe"
+  },
+  "order_id": "O012",
+  "customer_id": "C012",
+  "order_date": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P012",
+      "quantity": 1,
+      "unit_price": 599
+    },
+    {
+      "product_id": "P019",
+      "quantity": 1,
+      "unit_price": 499
+    }
+  ],
+  "total_amount": 1098,
+  "status": "Delivered",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450eff"
+  },
+  "order_id": "O013",
+  "customer_id": "C013",
+  "order_date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P013",
+      "quantity": 2,
+      "unit_price": 999
+    },
+    {
+      "product_id": "P020",
+      "quantity": 2,
+      "unit_price": 349
+    }
+  ],
+  "total_amount": 2696,
+  "status": "Shipped",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f00"
+  },
+  "order_id": "O014",
+  "customer_id": "C014",
+  "order_date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P014",
+      "quantity": 3,
+      "unit_price": 1299
+    },
+    {
+      "product_id": "P001",
+      "quantity": 1,
+      "unit_price": 1499
+    }
+  ],
+  "total_amount": 5396,
+  "status": "Pending",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f01"
+  },
+  "order_id": "O015",
+  "customer_id": "C015",
+  "order_date": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P015",
+      "quantity": 1,
+      "unit_price": 249
+    },
+    {
+      "product_id": "P002",
+      "quantity": 2,
+      "unit_price": 899
+    }
+  ],
+  "total_amount": 2047,
+  "status": "Cancelled",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f02"
+  },
+  "order_id": "O016",
+  "customer_id": "C016",
+  "order_date": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P016",
+      "quantity": 2,
+      "unit_price": 149
+    },
+    {
+      "product_id": "P003",
+      "quantity": 1,
+      "unit_price": 599
+    }
+  ],
+  "total_amount": 897,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f03"
+  },
+  "order_id": "O017",
+  "customer_id": "C017",
+  "order_date": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P017",
+      "quantity": 3,
+      "unit_price": 199
+    },
+    {
+      "product_id": "P004",
+      "quantity": 2,
+      "unit_price": 1999
+    }
+  ],
+  "total_amount": 4595,
+  "status": "Delivered",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f04"
+  },
+  "order_id": "O018",
+  "customer_id": "C018",
+  "order_date": {
+    "$date": "2026-01-18T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P018",
+      "quantity": 1,
+      "unit_price": 899
+    },
+    {
+      "product_id": "P005",
+      "quantity": 1,
+      "unit_price": 1299
+    }
+  ],
+  "total_amount": 2198,
+  "status": "Shipped",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f05"
+  },
+  "order_id": "O019",
+  "customer_id": "C019",
+  "order_date": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P019",
+      "quantity": 2,
+      "unit_price": 499
+    },
+    {
+      "product_id": "P006",
+      "quantity": 2,
+      "unit_price": 499
+    }
+  ],
+  "total_amount": 1996,
+  "status": "Pending",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f06"
+  },
+  "order_id": "O020",
+  "customer_id": "C020",
+  "order_date": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P020",
+      "quantity": 3,
+      "unit_price": 349
+    },
+    {
+      "product_id": "P007",
+      "quantity": 1,
+      "unit_price": 1199
+    }
+  ],
+  "total_amount": 2246,
+  "status": "Cancelled",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f07"
+  },
+  "order_id": "O021",
+  "customer_id": "C021",
+  "order_date": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P001",
+      "quantity": 1,
+      "unit_price": 1499
+    },
+    {
+      "product_id": "P008",
+      "quantity": 2,
+      "unit_price": 2499
+    }
+  ],
+  "total_amount": 6497,
+  "status": "Delivered",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f08"
+  },
+  "order_id": "O022",
+  "customer_id": "C022",
+  "order_date": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P002",
+      "quantity": 2,
+      "unit_price": 899
+    },
+    {
+      "product_id": "P009",
+      "quantity": 1,
+      "unit_price": 1799
+    }
+  ],
+  "total_amount": 3597,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f09"
+  },
+  "order_id": "O023",
+  "customer_id": "C023",
+  "order_date": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P003",
+      "quantity": 3,
+      "unit_price": 599
+    },
+    {
+      "product_id": "P010",
+      "quantity": 2,
+      "unit_price": 299
+    }
+  ],
+  "total_amount": 2395,
+  "status": "Shipped",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f0a"
+  },
+  "order_id": "O024",
+  "customer_id": "C024",
+  "order_date": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P004",
+      "quantity": 1,
+      "unit_price": 1999
+    },
+    {
+      "product_id": "P011",
+      "quantity": 1,
+      "unit_price": 399
+    }
+  ],
+  "total_amount": 2398,
+  "status": "Pending",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f0b"
+  },
+  "order_id": "O025",
+  "customer_id": "C025",
+  "order_date": {
+    "$date": "2026-01-25T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P005",
+      "quantity": 2,
+      "unit_price": 1299
+    },
+    {
+      "product_id": "P012",
+      "quantity": 2,
+      "unit_price": 599
+    }
+  ],
+  "total_amount": 3796,
+  "status": "Cancelled",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f0c"
+  },
+  "order_id": "O026",
+  "customer_id": "C026",
+  "order_date": {
+    "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P006",
+      "quantity": 3,
+      "unit_price": 499
+    },
+    {
+      "product_id": "P013",
+      "quantity": 1,
+      "unit_price": 999
+    }
+  ],
+  "total_amount": 2496,
+  "status": "Delivered",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f0d"
+  },
+  "order_id": "O027",
+  "customer_id": "C027",
+  "order_date": {
+    "$date": "2026-01-27T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P007",
+      "quantity": 1,
+      "unit_price": 1199
+    },
+    {
+      "product_id": "P014",
+      "quantity": 2,
+      "unit_price": 1299
+    }
+  ],
+  "total_amount": 3797,
+  "status": "Delivered",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f0e"
+  },
+  "order_id": "O028",
+  "customer_id": "C028",
+  "order_date": {
+    "$date": "2026-01-28T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P008",
+      "quantity": 2,
+      "unit_price": 2499
+    },
+    {
+      "product_id": "P015",
+      "quantity": 1,
+      "unit_price": 249
+    }
+  ],
+  "total_amount": 5247,
+  "status": "Shipped",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f0f"
+  },
+  "order_id": "O029",
+  "customer_id": "C029",
+  "order_date": {
+    "$date": "2026-01-29T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P009",
+      "quantity": 3,
+      "unit_price": 1799
+    },
+    {
+      "product_id": "P016",
+      "quantity": 2,
+      "unit_price": 149
+    }
+  ],
+  "total_amount": 5695,
+  "status": "Pending",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f10"
+  },
+  "order_id": "O030",
+  "customer_id": "C030",
+  "order_date": {
+    "$date": "2026-01-30T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P010",
+      "quantity": 1,
+      "unit_price": 299
+    },
+    {
+      "product_id": "P017",
+      "quantity": 1,
+      "unit_price": 199
+    }
+  ],
+  "total_amount": 498,
+  "status": "Cancelled",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f11"
+  },
+  "order_id": "O031",
+  "customer_id": "C001",
+  "order_date": {
+    "$date": "2026-01-31T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P011",
+      "quantity": 2,
+      "unit_price": 399
+    },
+    {
+      "product_id": "P018",
+      "quantity": 2,
+      "unit_price": 899
+    }
+  ],
+  "total_amount": 2596,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f12"
+  },
+  "order_id": "O032",
+  "customer_id": "C002",
+  "order_date": {
+    "$date": "2026-02-01T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P012",
+      "quantity": 3,
+      "unit_price": 599
+    },
+    {
+      "product_id": "P019",
+      "quantity": 1,
+      "unit_price": 499
+    }
+  ],
+  "total_amount": 2296,
+  "status": "Delivered",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f13"
+  },
+  "order_id": "O033",
+  "customer_id": "C003",
+  "order_date": {
+    "$date": "2026-02-02T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P013",
+      "quantity": 1,
+      "unit_price": 999
+    },
+    {
+      "product_id": "P020",
+      "quantity": 2,
+      "unit_price": 349
+    }
+  ],
+  "total_amount": 1697,
+  "status": "Shipped",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f14"
+  },
+  "order_id": "O034",
+  "customer_id": "C004",
+  "order_date": {
+    "$date": "2026-02-03T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P014",
+      "quantity": 2,
+      "unit_price": 1299
+    },
+    {
+      "product_id": "P001",
+      "quantity": 1,
+      "unit_price": 1499
+    }
+  ],
+  "total_amount": 4097,
+  "status": "Pending",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f15"
+  },
+  "order_id": "O035",
+  "customer_id": "C005",
+  "order_date": {
+    "$date": "2026-02-04T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P015",
+      "quantity": 3,
+      "unit_price": 249
+    },
+    {
+      "product_id": "P002",
+      "quantity": 2,
+      "unit_price": 899
+    }
+  ],
+  "total_amount": 2545,
+  "status": "Cancelled",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f16"
+  },
+  "order_id": "O036",
+  "customer_id": "C006",
+  "order_date": {
+    "$date": "2026-02-05T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P016",
+      "quantity": 1,
+      "unit_price": 149
+    },
+    {
+      "product_id": "P003",
+      "quantity": 1,
+      "unit_price": 599
+    }
+  ],
+  "total_amount": 748,
+  "status": "Delivered",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f17"
+  },
+  "order_id": "O037",
+  "customer_id": "C007",
+  "order_date": {
+    "$date": "2026-02-06T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P017",
+      "quantity": 2,
+      "unit_price": 199
+    },
+    {
+      "product_id": "P004",
+      "quantity": 2,
+      "unit_price": 1999
+    }
+  ],
+  "total_amount": 4396,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f18"
+  },
+  "order_id": "O038",
+  "customer_id": "C008",
+  "order_date": {
+    "$date": "2026-02-07T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P018",
+      "quantity": 3,
+      "unit_price": 899
+    },
+    {
+      "product_id": "P005",
+      "quantity": 1,
+      "unit_price": 1299
+    }
+  ],
+  "total_amount": 3996,
+  "status": "Shipped",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f19"
+  },
+  "order_id": "O039",
+  "customer_id": "C009",
+  "order_date": {
+    "$date": "2026-02-08T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P019",
+      "quantity": 1,
+      "unit_price": 499
+    },
+    {
+      "product_id": "P006",
+      "quantity": 2,
+      "unit_price": 499
+    }
+  ],
+  "total_amount": 1497,
+  "status": "Pending",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f1a"
+  },
+  "order_id": "O040",
+  "customer_id": "C010",
+  "order_date": {
+    "$date": "2026-02-09T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P020",
+      "quantity": 2,
+      "unit_price": 349
+    },
+    {
+      "product_id": "P007",
+      "quantity": 1,
+      "unit_price": 1199
+    }
+  ],
+  "total_amount": 1897,
+  "status": "Cancelled",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f1b"
+  },
+  "order_id": "O041",
+  "customer_id": "C011",
+  "order_date": {
+    "$date": "2026-02-10T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P001",
+      "quantity": 3,
+      "unit_price": 1499
+    },
+    {
+      "product_id": "P008",
+      "quantity": 2,
+      "unit_price": 2499
+    }
+  ],
+  "total_amount": 9495,
+  "status": "Delivered",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f1c"
+  },
+  "order_id": "O042",
+  "customer_id": "C012",
+  "order_date": {
+    "$date": "2026-02-11T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P002",
+      "quantity": 1,
+      "unit_price": 899
+    },
+    {
+      "product_id": "P009",
+      "quantity": 1,
+      "unit_price": 1799
+    }
+  ],
+  "total_amount": 2698,
+  "status": "Delivered",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f1d"
+  },
+  "order_id": "O043",
+  "customer_id": "C013",
+  "order_date": {
+    "$date": "2026-02-12T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P003",
+      "quantity": 2,
+      "unit_price": 599
+    },
+    {
+      "product_id": "P010",
+      "quantity": 2,
+      "unit_price": 299
+    }
+  ],
+  "total_amount": 1796,
+  "status": "Shipped",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f1e"
+  },
+  "order_id": "O044",
+  "customer_id": "C014",
+  "order_date": {
+    "$date": "2026-02-13T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P004",
+      "quantity": 3,
+      "unit_price": 1999
+    },
+    {
+      "product_id": "P011",
+      "quantity": 1,
+      "unit_price": 399
+    }
+  ],
+  "total_amount": 6396,
+  "status": "Pending",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f1f"
+  },
+  "order_id": "O045",
+  "customer_id": "C015",
+  "order_date": {
+    "$date": "2026-02-14T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P005",
+      "quantity": 1,
+      "unit_price": 1299
+    },
+    {
+      "product_id": "P012",
+      "quantity": 2,
+      "unit_price": 599
+    }
+  ],
+  "total_amount": 2497,
+  "status": "Cancelled",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f20"
+  },
+  "order_id": "O046",
+  "customer_id": "C016",
+  "order_date": {
+    "$date": "2026-02-15T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P006",
+      "quantity": 2,
+      "unit_price": 499
+    },
+    {
+      "product_id": "P013",
+      "quantity": 1,
+      "unit_price": 999
+    }
+  ],
+  "total_amount": 1997,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f21"
+  },
+  "order_id": "O047",
+  "customer_id": "C017",
+  "order_date": {
+    "$date": "2026-02-16T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P007",
+      "quantity": 3,
+      "unit_price": 1199
+    },
+    {
+      "product_id": "P014",
+      "quantity": 2,
+      "unit_price": 1299
+    }
+  ],
+  "total_amount": 6195,
+  "status": "Delivered",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f22"
+  },
+  "order_id": "O048",
+  "customer_id": "C018",
+  "order_date": {
+    "$date": "2026-02-17T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P008",
+      "quantity": 1,
+      "unit_price": 2499
+    },
+    {
+      "product_id": "P015",
+      "quantity": 1,
+      "unit_price": 249
+    }
+  ],
+  "total_amount": 2748,
+  "status": "Shipped",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f23"
+  },
+  "order_id": "O049",
+  "customer_id": "C019",
+  "order_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P009",
+      "quantity": 2,
+      "unit_price": 1799
+    },
+    {
+      "product_id": "P016",
+      "quantity": 2,
+      "unit_price": 149
+    }
+  ],
+  "total_amount": 3896,
+  "status": "Pending",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f24"
+  },
+  "order_id": "O050",
+  "customer_id": "C020",
+  "order_date": {
+    "$date": "2026-02-19T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P010",
+      "quantity": 3,
+      "unit_price": 299
+    },
+    {
+      "product_id": "P017",
+      "quantity": 1,
+      "unit_price": 199
+    }
+  ],
+  "total_amount": 1096,
+  "status": "Cancelled",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f25"
+  },
+  "order_id": "O051",
+  "customer_id": "C021",
+  "order_date": {
+    "$date": "2026-02-20T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P011",
+      "quantity": 1,
+      "unit_price": 399
+    },
+    {
+      "product_id": "P018",
+      "quantity": 2,
+      "unit_price": 899
+    }
+  ],
+  "total_amount": 2197,
+  "status": "Delivered",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f26"
+  },
+  "order_id": "O052",
+  "customer_id": "C022",
+  "order_date": {
+    "$date": "2026-02-21T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P012",
+      "quantity": 2,
+      "unit_price": 599
+    },
+    {
+      "product_id": "P019",
+      "quantity": 1,
+      "unit_price": 499
+    }
+  ],
+  "total_amount": 1697,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f27"
+  },
+  "order_id": "O053",
+  "customer_id": "C023",
+  "order_date": {
+    "$date": "2026-02-22T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P013",
+      "quantity": 3,
+      "unit_price": 999
+    },
+    {
+      "product_id": "P020",
+      "quantity": 2,
+      "unit_price": 349
+    }
+  ],
+  "total_amount": 3695,
+  "status": "Shipped",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f28"
+  },
+  "order_id": "O054",
+  "customer_id": "C024",
+  "order_date": {
+    "$date": "2026-02-23T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P014",
+      "quantity": 1,
+      "unit_price": 1299
+    },
+    {
+      "product_id": "P001",
+      "quantity": 1,
+      "unit_price": 1499
+    }
+  ],
+  "total_amount": 2798,
+  "status": "Pending",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f29"
+  },
+  "order_id": "O055",
+  "customer_id": "C025",
+  "order_date": {
+    "$date": "2026-02-24T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P015",
+      "quantity": 2,
+      "unit_price": 249
+    },
+    {
+      "product_id": "P002",
+      "quantity": 2,
+      "unit_price": 899
+    }
+  ],
+  "total_amount": 2296,
+  "status": "Cancelled",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f2a"
+  },
+  "order_id": "O056",
+  "customer_id": "C026",
+  "order_date": {
+    "$date": "2026-02-25T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P016",
+      "quantity": 3,
+      "unit_price": 149
+    },
+    {
+      "product_id": "P003",
+      "quantity": 1,
+      "unit_price": 599
+    }
+  ],
+  "total_amount": 1046,
+  "status": "Delivered",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f2b"
+  },
+  "order_id": "O057",
+  "customer_id": "C027",
+  "order_date": {
+    "$date": "2026-02-26T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P017",
+      "quantity": 1,
+      "unit_price": 199
+    },
+    {
+      "product_id": "P004",
+      "quantity": 2,
+      "unit_price": 1999
+    }
+  ],
+  "total_amount": 4197,
+  "status": "Delivered",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f2c"
+  },
+  "order_id": "O058",
+  "customer_id": "C028",
+  "order_date": {
+    "$date": "2026-02-27T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P018",
+      "quantity": 2,
+      "unit_price": 899
+    },
+    {
+      "product_id": "P005",
+      "quantity": 1,
+      "unit_price": 1299
+    }
+  ],
+  "total_amount": 3097,
+  "status": "Shipped",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f2d"
+  },
+  "order_id": "O059",
+  "customer_id": "C029",
+  "order_date": {
+    "$date": "2026-02-28T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P019",
+      "quantity": 3,
+      "unit_price": 499
+    },
+    {
+      "product_id": "P006",
+      "quantity": 2,
+      "unit_price": 499
+    }
+  ],
+  "total_amount": 2495,
+  "status": "Pending",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f2e"
+  },
+  "order_id": "O060",
+  "customer_id": "C030",
+  "order_date": {
+    "$date": "2026-03-01T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P020",
+      "quantity": 1,
+      "unit_price": 349
+    },
+    {
+      "product_id": "P007",
+      "quantity": 1,
+      "unit_price": 1199
+    }
+  ],
+  "total_amount": 1548,
+  "status": "Cancelled",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f2f"
+  },
+  "order_id": "O061",
+  "customer_id": "C001",
+  "order_date": {
+    "$date": "2026-03-02T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P001",
+      "quantity": 2,
+      "unit_price": 1499
+    },
+    {
+      "product_id": "P008",
+      "quantity": 2,
+      "unit_price": 2499
+    }
+  ],
+  "total_amount": 7996,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f30"
+  },
+  "order_id": "O062",
+  "customer_id": "C002",
+  "order_date": {
+    "$date": "2026-03-03T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P002",
+      "quantity": 3,
+      "unit_price": 899
+    },
+    {
+      "product_id": "P009",
+      "quantity": 1,
+      "unit_price": 1799
+    }
+  ],
+  "total_amount": 4496,
+  "status": "Delivered",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f31"
+  },
+  "order_id": "O063",
+  "customer_id": "C003",
+  "order_date": {
+    "$date": "2026-03-04T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P003",
+      "quantity": 1,
+      "unit_price": 599
+    },
+    {
+      "product_id": "P010",
+      "quantity": 2,
+      "unit_price": 299
+    }
+  ],
+  "total_amount": 1197,
+  "status": "Shipped",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f32"
+  },
+  "order_id": "O064",
+  "customer_id": "C004",
+  "order_date": {
+    "$date": "2026-03-05T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P004",
+      "quantity": 2,
+      "unit_price": 1999
+    },
+    {
+      "product_id": "P011",
+      "quantity": 1,
+      "unit_price": 399
+    }
+  ],
+  "total_amount": 4397,
+  "status": "Pending",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f33"
+  },
+  "order_id": "O065",
+  "customer_id": "C005",
+  "order_date": {
+    "$date": "2026-03-06T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P005",
+      "quantity": 3,
+      "unit_price": 1299
+    },
+    {
+      "product_id": "P012",
+      "quantity": 2,
+      "unit_price": 599
+    }
+  ],
+  "total_amount": 5095,
+  "status": "Cancelled",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f34"
+  },
+  "order_id": "O066",
+  "customer_id": "C006",
+  "order_date": {
+    "$date": "2026-03-07T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P006",
+      "quantity": 1,
+      "unit_price": 499
+    },
+    {
+      "product_id": "P013",
+      "quantity": 1,
+      "unit_price": 999
+    }
+  ],
+  "total_amount": 1498,
+  "status": "Delivered",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f35"
+  },
+  "order_id": "O067",
+  "customer_id": "C007",
+  "order_date": {
+    "$date": "2026-03-08T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P007",
+      "quantity": 2,
+      "unit_price": 1199
+    },
+    {
+      "product_id": "P014",
+      "quantity": 2,
+      "unit_price": 1299
+    }
+  ],
+  "total_amount": 4996,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f36"
+  },
+  "order_id": "O068",
+  "customer_id": "C008",
+  "order_date": {
+    "$date": "2026-03-09T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P008",
+      "quantity": 3,
+      "unit_price": 2499
+    },
+    {
+      "product_id": "P015",
+      "quantity": 1,
+      "unit_price": 249
+    }
+  ],
+  "total_amount": 7746,
+  "status": "Shipped",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f37"
+  },
+  "order_id": "O069",
+  "customer_id": "C009",
+  "order_date": {
+    "$date": "2026-03-10T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P009",
+      "quantity": 1,
+      "unit_price": 1799
+    },
+    {
+      "product_id": "P016",
+      "quantity": 2,
+      "unit_price": 149
+    }
+  ],
+  "total_amount": 2097,
+  "status": "Pending",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f38"
+  },
+  "order_id": "O070",
+  "customer_id": "C010",
+  "order_date": {
+    "$date": "2026-03-11T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P010",
+      "quantity": 2,
+      "unit_price": 299
+    },
+    {
+      "product_id": "P017",
+      "quantity": 1,
+      "unit_price": 199
+    }
+  ],
+  "total_amount": 797,
+  "status": "Cancelled",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f39"
+  },
+  "order_id": "O071",
+  "customer_id": "C011",
+  "order_date": {
+    "$date": "2026-03-12T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P011",
+      "quantity": 3,
+      "unit_price": 399
+    },
+    {
+      "product_id": "P018",
+      "quantity": 2,
+      "unit_price": 899
+    }
+  ],
+  "total_amount": 2995,
+  "status": "Delivered",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f3a"
+  },
+  "order_id": "O072",
+  "customer_id": "C012",
+  "order_date": {
+    "$date": "2026-03-13T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P012",
+      "quantity": 1,
+      "unit_price": 599
+    },
+    {
+      "product_id": "P019",
+      "quantity": 1,
+      "unit_price": 499
+    }
+  ],
+  "total_amount": 1098,
+  "status": "Delivered",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f3b"
+  },
+  "order_id": "O073",
+  "customer_id": "C013",
+  "order_date": {
+    "$date": "2026-03-14T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P013",
+      "quantity": 2,
+      "unit_price": 999
+    },
+    {
+      "product_id": "P020",
+      "quantity": 2,
+      "unit_price": 349
+    }
+  ],
+  "total_amount": 2696,
+  "status": "Shipped",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f3c"
+  },
+  "order_id": "O074",
+  "customer_id": "C014",
+  "order_date": {
+    "$date": "2026-03-15T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P014",
+      "quantity": 3,
+      "unit_price": 1299
+    },
+    {
+      "product_id": "P001",
+      "quantity": 1,
+      "unit_price": 1499
+    }
+  ],
+  "total_amount": 5396,
+  "status": "Pending",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f3d"
+  },
+  "order_id": "O075",
+  "customer_id": "C015",
+  "order_date": {
+    "$date": "2026-03-16T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P015",
+      "quantity": 1,
+      "unit_price": 249
+    },
+    {
+      "product_id": "P002",
+      "quantity": 2,
+      "unit_price": 899
+    }
+  ],
+  "total_amount": 2047,
+  "status": "Cancelled",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f3e"
+  },
+  "order_id": "O076",
+  "customer_id": "C016",
+  "order_date": {
+    "$date": "2026-03-17T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P016",
+      "quantity": 2,
+      "unit_price": 149
+    },
+    {
+      "product_id": "P003",
+      "quantity": 1,
+      "unit_price": 599
+    }
+  ],
+  "total_amount": 897,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f3f"
+  },
+  "order_id": "O077",
+  "customer_id": "C017",
+  "order_date": {
+    "$date": "2026-03-18T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P017",
+      "quantity": 3,
+      "unit_price": 199
+    },
+    {
+      "product_id": "P004",
+      "quantity": 2,
+      "unit_price": 1999
+    }
+  ],
+  "total_amount": 4595,
+  "status": "Delivered",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f40"
+  },
+  "order_id": "O078",
+  "customer_id": "C018",
+  "order_date": {
+    "$date": "2026-03-19T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P018",
+      "quantity": 1,
+      "unit_price": 899
+    },
+    {
+      "product_id": "P005",
+      "quantity": 1,
+      "unit_price": 1299
+    }
+  ],
+  "total_amount": 2198,
+  "status": "Shipped",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f41"
+  },
+  "order_id": "O079",
+  "customer_id": "C019",
+  "order_date": {
+    "$date": "2026-03-20T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P019",
+      "quantity": 2,
+      "unit_price": 499
+    },
+    {
+      "product_id": "P006",
+      "quantity": 2,
+      "unit_price": 499
+    }
+  ],
+  "total_amount": 1996,
+  "status": "Pending",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f42"
+  },
+  "order_id": "O080",
+  "customer_id": "C020",
+  "order_date": {
+    "$date": "2026-03-21T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P020",
+      "quantity": 3,
+      "unit_price": 349
+    },
+    {
+      "product_id": "P007",
+      "quantity": 1,
+      "unit_price": 1199
+    }
+  ],
+  "total_amount": 2246,
+  "status": "Cancelled",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f43"
+  },
+  "order_id": "O081",
+  "customer_id": "C021",
+  "order_date": {
+    "$date": "2026-03-22T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P001",
+      "quantity": 1,
+      "unit_price": 1499
+    },
+    {
+      "product_id": "P008",
+      "quantity": 2,
+      "unit_price": 2499
+    }
+  ],
+  "total_amount": 6497,
+  "status": "Delivered",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f44"
+  },
+  "order_id": "O082",
+  "customer_id": "C022",
+  "order_date": {
+    "$date": "2026-03-23T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P002",
+      "quantity": 2,
+      "unit_price": 899
+    },
+    {
+      "product_id": "P009",
+      "quantity": 1,
+      "unit_price": 1799
+    }
+  ],
+  "total_amount": 3597,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f45"
+  },
+  "order_id": "O083",
+  "customer_id": "C023",
+  "order_date": {
+    "$date": "2026-03-24T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P003",
+      "quantity": 3,
+      "unit_price": 599
+    },
+    {
+      "product_id": "P010",
+      "quantity": 2,
+      "unit_price": 299
+    }
+  ],
+  "total_amount": 2395,
+  "status": "Shipped",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f46"
+  },
+  "order_id": "O084",
+  "customer_id": "C024",
+  "order_date": {
+    "$date": "2026-03-25T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P004",
+      "quantity": 1,
+      "unit_price": 1999
+    },
+    {
+      "product_id": "P011",
+      "quantity": 1,
+      "unit_price": 399
+    }
+  ],
+  "total_amount": 2398,
+  "status": "Pending",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f47"
+  },
+  "order_id": "O085",
+  "customer_id": "C025",
+  "order_date": {
+    "$date": "2026-03-26T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P005",
+      "quantity": 2,
+      "unit_price": 1299
+    },
+    {
+      "product_id": "P012",
+      "quantity": 2,
+      "unit_price": 599
+    }
+  ],
+  "total_amount": 3796,
+  "status": "Cancelled",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f48"
+  },
+  "order_id": "O086",
+  "customer_id": "C026",
+  "order_date": {
+    "$date": "2026-03-27T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P006",
+      "quantity": 3,
+      "unit_price": 499
+    },
+    {
+      "product_id": "P013",
+      "quantity": 1,
+      "unit_price": 999
+    }
+  ],
+  "total_amount": 2496,
+  "status": "Delivered",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f49"
+  },
+  "order_id": "O087",
+  "customer_id": "C027",
+  "order_date": {
+    "$date": "2026-03-28T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P007",
+      "quantity": 1,
+      "unit_price": 1199
+    },
+    {
+      "product_id": "P014",
+      "quantity": 2,
+      "unit_price": 1299
+    }
+  ],
+  "total_amount": 3797,
+  "status": "Delivered",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f4a"
+  },
+  "order_id": "O088",
+  "customer_id": "C028",
+  "order_date": {
+    "$date": "2026-03-29T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P008",
+      "quantity": 2,
+      "unit_price": 2499
+    },
+    {
+      "product_id": "P015",
+      "quantity": 1,
+      "unit_price": 249
+    }
+  ],
+  "total_amount": 5247,
+  "status": "Shipped",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f4b"
+  },
+  "order_id": "O089",
+  "customer_id": "C029",
+  "order_date": {
+    "$date": "2026-03-30T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P009",
+      "quantity": 3,
+      "unit_price": 1799
+    },
+    {
+      "product_id": "P016",
+      "quantity": 2,
+      "unit_price": 149
+    }
+  ],
+  "total_amount": 5695,
+  "status": "Pending",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f4c"
+  },
+  "order_id": "O090",
+  "customer_id": "C030",
+  "order_date": {
+    "$date": "2026-03-31T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P010",
+      "quantity": 1,
+      "unit_price": 299
+    },
+    {
+      "product_id": "P017",
+      "quantity": 1,
+      "unit_price": 199
+    }
+  ],
+  "total_amount": 498,
+  "status": "Cancelled",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f4d"
+  },
+  "order_id": "O091",
+  "customer_id": "C001",
+  "order_date": {
+    "$date": "2026-04-01T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P011",
+      "quantity": 2,
+      "unit_price": 399
+    },
+    {
+      "product_id": "P018",
+      "quantity": 2,
+      "unit_price": 899
+    }
+  ],
+  "total_amount": 2596,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f4e"
+  },
+  "order_id": "O092",
+  "customer_id": "C002",
+  "order_date": {
+    "$date": "2026-04-02T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P012",
+      "quantity": 3,
+      "unit_price": 599
+    },
+    {
+      "product_id": "P019",
+      "quantity": 1,
+      "unit_price": 499
+    }
+  ],
+  "total_amount": 2296,
+  "status": "Delivered",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f4f"
+  },
+  "order_id": "O093",
+  "customer_id": "C003",
+  "order_date": {
+    "$date": "2026-04-03T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P013",
+      "quantity": 1,
+      "unit_price": 999
+    },
+    {
+      "product_id": "P020",
+      "quantity": 2,
+      "unit_price": 349
+    }
+  ],
+  "total_amount": 1697,
+  "status": "Shipped",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f50"
+  },
+  "order_id": "O094",
+  "customer_id": "C004",
+  "order_date": {
+    "$date": "2026-04-04T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P014",
+      "quantity": 2,
+      "unit_price": 1299
+    },
+    {
+      "product_id": "P001",
+      "quantity": 1,
+      "unit_price": 1499
+    }
+  ],
+  "total_amount": 4097,
+  "status": "Pending",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f51"
+  },
+  "order_id": "O095",
+  "customer_id": "C005",
+  "order_date": {
+    "$date": "2026-04-05T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P015",
+      "quantity": 3,
+      "unit_price": 249
+    },
+    {
+      "product_id": "P002",
+      "quantity": 2,
+      "unit_price": 899
+    }
+  ],
+  "total_amount": 2545,
+  "status": "Cancelled",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f52"
+  },
+  "order_id": "O096",
+  "customer_id": "C006",
+  "order_date": {
+    "$date": "2026-04-06T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P016",
+      "quantity": 1,
+      "unit_price": 149
+    },
+    {
+      "product_id": "P003",
+      "quantity": 1,
+      "unit_price": 599
+    }
+  ],
+  "total_amount": 748,
+  "status": "Delivered",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f53"
+  },
+  "order_id": "O097",
+  "customer_id": "C007",
+  "order_date": {
+    "$date": "2026-04-07T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P017",
+      "quantity": 2,
+      "unit_price": 199
+    },
+    {
+      "product_id": "P004",
+      "quantity": 2,
+      "unit_price": 1999
+    }
+  ],
+  "total_amount": 4396,
+  "status": "Delivered",
+  "payment_method": "UPI"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f54"
+  },
+  "order_id": "O098",
+  "customer_id": "C008",
+  "order_date": {
+    "$date": "2026-04-08T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P018",
+      "quantity": 3,
+      "unit_price": 899
+    },
+    {
+      "product_id": "P005",
+      "quantity": 1,
+      "unit_price": 1299
+    }
+  ],
+  "total_amount": 3996,
+  "status": "Shipped",
+  "payment_method": "Card"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f55"
+  },
+  "order_id": "O099",
+  "customer_id": "C009",
+  "order_date": {
+    "$date": "2026-04-09T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P019",
+      "quantity": 1,
+      "unit_price": 499
+    },
+    {
+      "product_id": "P006",
+      "quantity": 2,
+      "unit_price": 499
+    }
+  ],
+  "total_amount": 1497,
+  "status": "Pending",
+  "payment_method": "COD"
+},
+{
+  "_id": {
+    "$oid": "6b1e7ca75e8b0e0ed5450f56"
+  },
+  "order_id": "O100",
+  "customer_id": "C010",
+  "order_date": {
+    "$date": "2026-04-10T00:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": "P020",
+      "quantity": 2,
+      "unit_price": 349
+    },
+    {
+      "product_id": "P007",
+      "quantity": 1,
+      "unit_price": 1199
+    }
+  ],
+  "total_amount": 1897,
+  "status": "Cancelled",
+  "payment_method": "UPI"
+}]

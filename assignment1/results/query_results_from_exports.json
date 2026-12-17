@@ -1,0 +1,652 @@
+{
+  "method": "Independently computed from uploaded clean exports. Corresponding MongoDB queries in 04_queries.js; not live execution.",
+  "results": {
+    "01_all_customers": [
+      {
+        "customer_id": "C001",
+        "name": "Aarav Sharma",
+        "city": "Delhi",
+        "email": "customer1@example.com"
+      },
+      {
+        "customer_id": "C002",
+        "name": "Vivaan Sharma",
+        "city": "Mumbai",
+        "email": "customer2@example.com"
+      },
+      {
+        "customer_id": "C003",
+        "name": "Aditya Sharma",
+        "city": "Dehradun",
+        "email": "customer3@example.com"
+      },
+      {
+        "customer_id": "C004",
+        "name": "Arjun Sharma",
+        "city": "Bengaluru",
+        "email": "customer4@example.com"
+      },
+      {
+        "customer_id": "C005",
+        "name": "Rohan Sharma",
+        "city": "Pune",
+        "email": "customer5@example.com"
+      },
+      {
+        "customer_id": "C006",
+        "name": "Ishaan Sharma",
+        "city": "Jaipur",
+        "email": "customer6@example.com"
+      },
+      {
+        "customer_id": "C007",
+        "name": "Kabir Sharma",
+        "city": "Delhi",
+        "email": "customer7@example.com"
+      },
+      {
+        "customer_id": "C008",
+        "name": "Rahul Sharma",
+        "city": "Mumbai",
+        "email": "customer8@example.com"
+      },
+      {
+        "customer_id": "C009",
+        "name": "Ananya Sharma",
+        "city": "Dehradun",
+        "email": "customer9@example.com"
+      },
+      {
+        "customer_id": "C010",
+        "name": "Diya Sharma",
+        "city": "Bengaluru",
+        "email": "customer10@example.com"
+      },
+      {
+        "customer_id": "C011",
+        "name": "Aarav Verma",
+        "city": "Pune",
+        "email": "customer11@example.com"
+      },
+      {
+        "customer_id": "C012",
+        "name": "Vivaan Verma",
+        "city": "Jaipur",
+        "email": "customer12@example.com"
+      },
+      {
+        "customer_id": "C013",
+        "name": "Aditya Verma",
+        "city": "Delhi",
+        "email": "customer13@example.com"
+      },
+      {
+        "customer_id": "C014",
+        "name": "Arjun Verma",
+        "city": "Mumbai",
+        "email": "customer14@example.com"
+      },
+      {
+        "customer_id": "C015",
+        "name": "Rohan Verma",
+        "city": "Dehradun",
+        "email": "customer15@example.com"
+      },
+      {
+        "customer_id": "C016",
+        "name": "Ishaan Verma",
+        "city": "Bengaluru",
+        "email": "customer16@example.com"
+      },
+      {
+        "customer_id": "C017",
+        "name": "Kabir Verma",
+        "city": "Pune",
+        "email": "customer17@example.com"
+      },
+      {
+        "customer_id": "C018",
+        "name": "Rahul Verma",
+        "city": "Jaipur",
+        "email": "customer18@example.com"
+      },
+      {
+        "customer_id": "C019",
+        "name": "Ananya Verma",
+        "city": "Delhi",
+        "email": "customer19@example.com"
+      },
+      {
+        "customer_id": "C020",
+        "name": "Diya Verma",
+        "city": "Mumbai",
+        "email": "customer20@example.com"
+      },
+      {
+        "customer_id": "C021",
+        "name": "Aarav Gupta",
+        "city": "Dehradun",
+        "email": "customer21@example.com"
+      },
+      {
+        "customer_id": "C022",
+        "name": "Vivaan Gupta",
+        "city": "Bengaluru",
+        "email": "customer22@example.com"
+      },
+      {
+        "customer_id": "C023",
+        "name": "Aditya Gupta",
+        "city": "Pune",
+        "email": "customer23@example.com"
+      },
+      {
+        "customer_id": "C024",
+        "name": "Arjun Gupta",
+        "city": "Jaipur",
+        "email": "customer24@example.com"
+      },
+      {
+        "customer_id": "C025",
+        "name": "Rohan Gupta",
+        "city": "Delhi",
+        "email": "customer25@example.com"
+      },
+      {
+        "customer_id": "C026",
+        "name": "Ishaan Gupta",
+        "city": "Mumbai",
+        "email": "customer26@example.com"
+      },
+      {
+        "customer_id": "C027",
+        "name": "Kabir Gupta",
+        "city": "Dehradun",
+        "email": "customer27@example.com"
+      },
+      {
+        "customer_id": "C028",
+        "name": "Rahul Gupta",
+        "city": "Bengaluru",
+        "email": "customer28@example.com"
+      },
+      {
+        "customer_id": "C029",
+        "name": "Ananya Gupta",
+        "city": "Pune",
+        "email": "customer29@example.com"
+      },
+      {
+        "customer_id": "C030",
+        "name": "Diya Gupta",
+        "city": "Jaipur",
+        "email": "customer30@example.com"
+      }
+    ],
+    "02_delhi_customers": [
+      {
+        "customer_id": "C001",
+        "name": "Aarav Sharma",
+        "city": "Delhi",
+        "email": "customer1@example.com"
+      },
+      {
+        "customer_id": "C007",
+        "name": "Kabir Sharma",
+        "city": "Delhi",
+        "email": "customer7@example.com"
+      },
+      {
+        "customer_id": "C013",
+        "name": "Aditya Verma",
+        "city": "Delhi",
+        "email": "customer13@example.com"
+      },
+      {
+        "customer_id": "C019",
+        "name": "Ananya Verma",
+        "city": "Delhi",
+        "email": "customer19@example.com"
+      },
+      {
+        "customer_id": "C025",
+        "name": "Rohan Gupta",
+        "city": "Delhi",
+        "email": "customer25@example.com"
+      }
+    ],
+    "03_product_projection": [
+      {
+        "product_name": "Headphones",
+        "price": 1499
+      },
+      {
+        "product_name": "Keyboard",
+        "price": 899
+      },
+      {
+        "product_name": "Mouse",
+        "price": 599
+      },
+      {
+        "product_name": "Speaker",
+        "price": 1999
+      },
+      {
+        "product_name": "Power Bank",
+        "price": 1299
+      },
+      {
+        "product_name": "T-Shirt",
+        "price": 499
+      },
+      {
+        "product_name": "Jeans",
+        "price": 1199
+      },
+      {
+        "product_name": "Jacket",
+        "price": 2499
+      },
+      {
+        "product_name": "Shoes",
+        "price": 1799
+      },
+      {
+        "product_name": "Cap",
+        "price": 299
+      },
+      {
+        "product_name": "Water Bottle",
+        "price": 399
+      },
+      {
+        "product_name": "Lunch Box",
+        "price": 599
+      },
+      {
+        "product_name": "Table Lamp",
+        "price": 999
+      },
+      {
+        "product_name": "Bedsheet",
+        "price": 1299
+      },
+      {
+        "product_name": "Coffee Mug",
+        "price": 249
+      },
+      {
+        "product_name": "Notebook",
+        "price": 149
+      },
+      {
+        "product_name": "Pen Set",
+        "price": 199
+      },
+      {
+        "product_name": "Backpack",
+        "price": 899
+      },
+      {
+        "product_name": "Calculator",
+        "price": 499
+      },
+      {
+        "product_name": "Desk Organizer",
+        "price": 349
+      }
+    ],
+    "04_top_five_prices": [
+      {
+        "product_name": "Jacket",
+        "price": 2499
+      },
+      {
+        "product_name": "Speaker",
+        "price": 1999
+      },
+      {
+        "product_name": "Shoes",
+        "price": 1799
+      },
+      {
+        "product_name": "Headphones",
+        "price": 1499
+      },
+      {
+        "product_name": "Power Bank",
+        "price": 1299
+      }
+    ],
+    "05_electronics_above_1000": [
+      {
+        "product_id": "P001",
+        "product_name": "Headphones",
+        "category": "Electronics",
+        "price": 1499,
+        "stock": 17
+      },
+      {
+        "product_id": "P004",
+        "product_name": "Speaker",
+        "category": "Electronics",
+        "price": 1999,
+        "stock": 38
+      },
+      {
+        "product_id": "P005",
+        "product_name": "Power Bank",
+        "category": "Electronics",
+        "price": 1299,
+        "stock": 45
+      }
+    ],
+    "06_delivered_count": 40,
+    "07_january_order_ids": [
+      {
+        "order_id": "O001",
+        "order_date": {
+          "$date": "2026-01-01T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O002",
+        "order_date": {
+          "$date": "2026-01-02T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O003",
+        "order_date": {
+          "$date": "2026-01-03T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O004",
+        "order_date": {
+          "$date": "2026-01-04T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O005",
+        "order_date": {
+          "$date": "2026-01-05T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O006",
+        "order_date": {
+          "$date": "2026-01-06T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O007",
+        "order_date": {
+          "$date": "2026-01-07T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O008",
+        "order_date": {
+          "$date": "2026-01-08T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O009",
+        "order_date": {
+          "$date": "2026-01-09T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O010",
+        "order_date": {
+          "$date": "2026-01-10T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O011",
+        "order_date": {
+          "$date": "2026-01-11T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O012",
+        "order_date": {
+          "$date": "2026-01-12T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O013",
+        "order_date": {
+          "$date": "2026-01-13T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O014",
+        "order_date": {
+          "$date": "2026-01-14T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O015",
+        "order_date": {
+          "$date": "2026-01-15T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O016",
+        "order_date": {
+          "$date": "2026-01-16T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O017",
+        "order_date": {
+          "$date": "2026-01-17T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O018",
+        "order_date": {
+          "$date": "2026-01-18T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O019",
+        "order_date": {
+          "$date": "2026-01-19T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O020",
+        "order_date": {
+          "$date": "2026-01-20T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O021",
+        "order_date": {
+          "$date": "2026-01-21T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O022",
+        "order_date": {
+          "$date": "2026-01-22T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O023",
+        "order_date": {
+          "$date": "2026-01-23T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O024",
+        "order_date": {
+          "$date": "2026-01-24T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O025",
+        "order_date": {
+          "$date": "2026-01-25T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O026",
+        "order_date": {
+          "$date": "2026-01-26T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O027",
+        "order_date": {
+          "$date": "2026-01-27T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O028",
+        "order_date": {
+          "$date": "2026-01-28T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O029",
+        "order_date": {
+          "$date": "2026-01-29T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O030",
+        "order_date": {
+          "$date": "2026-01-30T00:00:00.000Z"
+        }
+      },
+      {
+        "order_id": "O031",
+        "order_date": {
+          "$date": "2026-01-31T00:00:00.000Z"
+        }
+      }
+    ],
+    "08_orders_containing_P001": [
+      {
+        "order_id": "O001"
+      },
+      {
+        "order_id": "O014"
+      },
+      {
+        "order_id": "O021"
+      },
+      {
+        "order_id": "O034"
+      },
+      {
+        "order_id": "O041"
+      },
+      {
+        "order_id": "O054"
+      },
+      {
+        "order_id": "O061"
+      },
+      {
+        "order_id": "O074"
+      },
+      {
+        "order_id": "O081"
+      },
+      {
+        "order_id": "O094"
+      }
+    ],
+    "09_orders_P001_quantity_ge_2": [
+      {
+        "order_id": "O001"
+      },
+      {
+        "order_id": "O041"
+      },
+      {
+        "order_id": "O061"
+      }
+    ],
+    "10_orders_join_customers": [
+      {
+        "order_id": "O001",
+        "customer_name": "Aarav Sharma",
+        "city": "Delhi",
+        "total_amount": 7996,
+        "status": "Delivered"
+      },
+      {
+        "order_id": "O002",
+        "customer_name": "Vivaan Sharma",
+        "city": "Mumbai",
+        "total_amount": 4496,
+        "status": "Delivered"
+      },
+      {
+        "order_id": "O003",
+        "customer_name": "Aditya Sharma",
+        "city": "Dehradun",
+        "total_amount": 1197,
+        "status": "Shipped"
+      },
+      {
+        "order_id": "O004",
+        "customer_name": "Arjun Sharma",
+        "city": "Bengaluru",
+        "total_amount": 4397,
+        "status": "Pending"
+      },
+      {
+        "order_id": "O005",
+        "customer_name": "Rohan Sharma",
+        "city": "Pune",
+        "total_amount": 5095,
+        "status": "Cancelled"
+      }
+    ],
+    "11_order_O001_product_details": [
+      {
+        "order_id": "O001",
+        "product_name": "Headphones",
+        "quantity": 2,
+        "unit_price": 1499
+      },
+      {
+        "order_id": "O001",
+        "product_name": "Jacket",
+        "quantity": 2,
+        "unit_price": 2499
+      }
+    ],
+    "12_order_status_summary": [
+      {
+        "_id": "Delivered",
+        "total_orders": 40
+      },
+      {
+        "_id": "Cancelled",
+        "total_orders": 20
+      },
+      {
+        "_id": "Pending",
+        "total_orders": 20
+      },
+      {
+        "_id": "Shipped",
+        "total_orders": 20
+      }
+    ],
+    "13_order_total_reconciliation": {
+      "order_count": 100,
+      "total_order_amount": 321200,
+      "item_total": 321200
+    }
+  }
+}
