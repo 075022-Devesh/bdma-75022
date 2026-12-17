@@ -11,7 +11,7 @@ Use MongoDB aggregation to analyse hotel booking demand and answer two business 
 
 ## Data source
 
-[Hotel Booking Demand — Kaggle](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand) (Jesse Mostipak), based on the [original study by Antonio et al. (2019)](https://doi.org/10.1016/j.dib.2018.11.126). The dataset contains 119,390 bookings for City Hotel and Resort Hotel between July 2015 and August 2017. See [dataset details and downloads](data/README.md).
+[Hotel Booking Demand — Kaggle](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand) (Jesse Mostipak), based on the [original study by Antonio et al. (2019)](https://doi.org/10.1016/j.dib.2018.11.126). The dataset contains 119,390 bookings for City Hotel and Resort Hotel between July 2015 and August 2017. Download the [original CSV dataset](data/raw/hotel_bookings.csv.gz) (extract with 7-Zip), or see [dataset details and downloads](data/README.md). All 119,390 rows and 32 source fields match the MongoDB raw export after normalising null/date and numeric types.
 
 ## Design and preparation
 

@@ -12,5 +12,15 @@
     "gzip_bytes": 3563920,
     "gzip_sha256": "821ae7b8fdf0e90038a154f04d3b99407a6bea9cf5d025ed9c513b49932188bd",
     "documents": 119390
+  },
+  "hotel_bookings_csv": {
+    "file": "raw/hotel_bookings.csv.gz",
+    "original_csv_bytes": 16855599,
+    "original_csv_sha256": "7c2ae42a7353905ea136e5c2287f17c92c5435826598bfbb8491c6f0c7b1fc06",
+    "gzip_bytes": 1269705,
+    "gzip_sha256": "2db0b6727b64cccf2b3b60c8634f1c9d913fecffc41e1821a7668a497fec5007",
+    "rows": 119390,
+    "source_fields": 32,
+    "row_field_mismatches_after_type_normalization": 0
   }
 }
