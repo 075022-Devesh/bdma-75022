@@ -1,0 +1,572 @@
+[{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2016,
+    "month": "March"
+  },
+  "completed_bookings": 1386,
+  "total_revenue": 256759.57,
+  "average_adr": 56.73,
+  "total_nights": 4409
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2016,
+    "month": "July"
+  },
+  "completed_bookings": 2069,
+  "total_revenue": 743551.81,
+  "average_adr": 115.35,
+  "total_nights": 6600
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2016,
+    "month": "June"
+  },
+  "completed_bookings": 970,
+  "total_revenue": 510518.43,
+  "average_adr": 100.57,
+  "total_nights": 5546
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2016,
+    "month": "October"
+  },
+  "completed_bookings": 2239,
+  "total_revenue": 719643.48,
+  "average_adr": 112.1,
+  "total_nights": 6458
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2016,
+    "month": "December"
+  },
+  "completed_bookings": 1027,
+  "total_revenue": 244487.39,
+  "average_adr": 73.38,
+  "total_nights": 3329
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2017,
+    "month": "February"
+  },
+  "completed_bookings": 1185,
+  "total_revenue": 213572.62,
+  "average_adr": 57.02,
+  "total_nights": 3819
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2016,
+    "month": "September"
+  },
+  "completed_bookings": 1063,
+  "total_revenue": 518866.35,
+  "average_adr": 104.74,
+  "total_nights": 5432
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2017,
+    "month": "January"
+  },
+  "completed_bookings": 1087,
+  "total_revenue": 159454.55,
+  "average_adr": 51.79,
+  "total_nights": 3079
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2017,
+    "month": "March"
+  },
+  "completed_bookings": 2106,
+  "total_revenue": 585675.11,
+  "average_adr": 93.5,
+  "total_nights": 6331
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2017,
+    "month": "August"
+  },
+  "completed_bookings": 1103,
+  "total_revenue": 1084751.27,
+  "average_adr": 202.42,
+  "total_nights": 5564
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2017,
+    "month": "June"
+  },
+  "completed_bookings": 2153,
+  "total_revenue": 832834.32,
+  "average_adr": 129.16,
+  "total_nights": 6405
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2015,
+    "month": "September"
+  },
+  "completed_bookings": 1974,
+  "total_revenue": 588544.97,
+  "average_adr": 104.17,
+  "total_nights": 5467
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2016,
+    "month": "April"
+  },
+  "completed_bookings": 2012,
+  "total_revenue": 578236.36,
+  "average_adr": 99.83,
+  "total_nights": 5784
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2015,
+    "month": "December"
+  },
+  "completed_bookings": 969,
+  "total_revenue": 228337.4,
+  "average_adr": 78.76,
+  "total_nights": 2823
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2017,
+    "month": "June"
+  },
+  "completed_bookings": 1041,
+  "total_revenue": 604903.82,
+  "average_adr": 117.57,
+  "total_nights": 5318
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2016,
+    "month": "November"
+  },
+  "completed_bookings": 1725,
+  "total_revenue": 494472.78,
+  "average_adr": 96.23,
+  "total_nights": 5104
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2017,
+    "month": "May"
+  },
+  "completed_bookings": 1202,
+  "total_revenue": 444897.6,
+  "average_adr": 83.47,
+  "total_nights": 5352
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2015,
+    "month": "October"
+  },
+  "completed_bookings": 1137,
+  "total_revenue": 263345.23,
+  "average_adr": 58.1,
+  "total_nights": 4465
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2016,
+    "month": "August"
+  },
+  "completed_bookings": 1094,
+  "total_revenue": 1001850.12,
+  "average_adr": 189.3,
+  "total_nights": 5674
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2015,
+    "month": "September"
+  },
+  "completed_bookings": 1031,
+  "total_revenue": 466075.7,
+  "average_adr": 88.58,
+  "total_nights": 5564
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2015,
+    "month": "December"
+  },
+  "completed_bookings": 935,
+  "total_revenue": 201184.17,
+  "average_adr": 66.75,
+  "total_nights": 2875
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2015,
+    "month": "July"
+  },
+  "completed_bookings": 1041,
+  "total_revenue": 678694.1,
+  "average_adr": 127.27,
+  "total_nights": 5375
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2016,
+    "month": "January"
+  },
+  "completed_bookings": 919,
+  "total_revenue": 175232.07,
+  "average_adr": 75.87,
+  "total_nights": 2289
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2017,
+    "month": "March"
+  },
+  "completed_bookings": 1156,
+  "total_revenue": 298800.66,
+  "average_adr": 58.88,
+  "total_nights": 5107
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2017,
+    "month": "February"
+  },
+  "completed_bookings": 1602,
+  "total_revenue": 449260.99,
+  "average_adr": 90.98,
+  "total_nights": 4891
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2017,
+    "month": "July"
+  },
+  "completed_bookings": 2230,
+  "total_revenue": 862229.75,
+  "average_adr": 125.57,
+  "total_nights": 6861
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2017,
+    "month": "July"
+  },
+  "completed_bookings": 1084,
+  "total_revenue": 954500.86,
+  "average_adr": 172.96,
+  "total_nights": 5597
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2015,
+    "month": "July"
+  },
+  "completed_bookings": 454,
+  "total_revenue": 79645.69,
+  "average_adr": 74.4,
+  "total_nights": 1089
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2016,
+    "month": "April"
+  },
+  "completed_bookings": 1328,
+  "total_revenue": 317536.26,
+  "average_adr": 67.91,
+  "total_nights": 4736
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2016,
+    "month": "November"
+  },
+  "completed_bookings": 1040,
+  "total_revenue": 192628.72,
+  "average_adr": 51.87,
+  "total_nights": 3713
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2016,
+    "month": "August"
+  },
+  "completed_bookings": 2115,
+  "total_revenue": 805804.03,
+  "average_adr": 122.67,
+  "total_nights": 6744
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2016,
+    "month": "May"
+  },
+  "completed_bookings": 1295,
+  "total_revenue": 380692.27,
+  "average_adr": 72.59,
+  "total_nights": 5376
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2017,
+    "month": "April"
+  },
+  "completed_bookings": 1988,
+  "total_revenue": 790842.45,
+  "average_adr": 124.81,
+  "total_nights": 6339
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2015,
+    "month": "October"
+  },
+  "completed_bookings": 2047,
+  "total_revenue": 521369.65,
+  "average_adr": 92.96,
+  "total_nights": 5560
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2017,
+    "month": "May"
+  },
+  "completed_bookings": 2328,
+  "total_revenue": 876838.41,
+  "average_adr": 131.99,
+  "total_nights": 6607
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2017,
+    "month": "April"
+  },
+  "completed_bookings": 1202,
+  "total_revenue": 412423.65,
+  "average_adr": 85.92,
+  "total_nights": 4905
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2016,
+    "month": "May"
+  },
+  "completed_bookings": 2204,
+  "total_revenue": 691974.92,
+  "average_adr": 110.69,
+  "total_nights": 6256
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2016,
+    "month": "December"
+  },
+  "completed_bookings": 1391,
+  "total_revenue": 413031.66,
+  "average_adr": 96.2,
+  "total_nights": 4265
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2016,
+    "month": "July"
+  },
+  "completed_bookings": 972,
+  "total_revenue": 780924.53,
+  "average_adr": 155.31,
+  "total_nights": 5340
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2016,
+    "month": "September"
+  },
+  "completed_bookings": 2295,
+  "total_revenue": 770081,
+  "average_adr": 120.87,
+  "total_nights": 6407
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2016,
+    "month": "March"
+  },
+  "completed_bookings": 1921,
+  "total_revenue": 510550.81,
+  "average_adr": 88.58,
+  "total_nights": 5809
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2015,
+    "month": "November"
+  },
+  "completed_bookings": 924,
+  "total_revenue": 191210.34,
+  "average_adr": 72.15,
+  "total_nights": 2652
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2016,
+    "month": "October"
+  },
+  "completed_bookings": 1396,
+  "total_revenue": 352458.36,
+  "average_adr": 66.63,
+  "total_nights": 5289
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2017,
+    "month": "January"
+  },
+  "completed_bookings": 1314,
+  "total_revenue": 352313.25,
+  "average_adr": 87.85,
+  "total_nights": 3948
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2016,
+    "month": "February"
+  },
+  "completed_bookings": 1103,
+  "total_revenue": 165082.12,
+  "average_adr": 52.04,
+  "total_nights": 3176
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2015,
+    "month": "August"
+  },
+  "completed_bookings": 1239,
+  "total_revenue": 285197.49,
+  "average_adr": 82.33,
+  "total_nights": 3500
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2016,
+    "month": "January"
+  },
+  "completed_bookings": 748,
+  "total_revenue": 89289.31,
+  "average_adr": 46.39,
+  "total_nights": 1946
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2015,
+    "month": "August"
+  },
+  "completed_bookings": 1026,
+  "total_revenue": 852455.22,
+  "average_adr": 155.78,
+  "total_nights": 5608
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2016,
+    "month": "February"
+  },
+  "completed_bookings": 1422,
+  "total_revenue": 318750.98,
+  "average_adr": 83.14,
+  "total_nights": 3857
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "year": 2015,
+    "month": "November"
+  },
+  "completed_bookings": 903,
+  "total_revenue": 155481.15,
+  "average_adr": 46.79,
+  "total_nights": 3220
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2017,
+    "month": "August"
+  },
+  "completed_bookings": 1998,
+  "total_revenue": 885430.33,
+  "average_adr": 137.87,
+  "total_nights": 6571
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "year": 2016,
+    "month": "June"
+  },
+  "completed_bookings": 2195,
+  "total_revenue": 634281.95,
+  "average_adr": 107.34,
+  "total_nights": 5851
+}]

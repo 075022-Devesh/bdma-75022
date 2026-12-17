@@ -1,0 +1,16 @@
+{
+  "bookings_raw": {
+    "raw_json_bytes": 115947809,
+    "original_json_sha256": "b6a9dcafe5034c71f21c9e894a25c8b1432bc21c4706a327d1d63f6091d357a7",
+    "gzip_bytes": 2603806,
+    "gzip_sha256": "6fe3c80960e1765a032d0880678d89c1e09094cf4396a6a8121ada22bced8a8e",
+    "documents": 119390
+  },
+  "bookings_clean": {
+    "raw_json_bytes": 153073068,
+    "original_json_sha256": "ade394c5420014a70453049a7481f009bb70cba41929e8508c85cd1b15811113",
+    "gzip_bytes": 3563920,
+    "gzip_sha256": "821ae7b8fdf0e90038a154f04d3b99407a6bea9cf5d025ed9c513b49932188bd",
+    "documents": 119390
+  }
+}

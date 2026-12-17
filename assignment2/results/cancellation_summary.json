@@ -1,0 +1,126 @@
+[{
+  "_id": {
+    "hotel": "City Hotel",
+    "segment": "Corporate"
+  },
+  "total_bookings": 2986,
+  "cancelled_bookings": 641,
+  "cancellation_rate": 21.47
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "segment": "Offline TA/TO"
+  },
+  "total_bookings": 7472,
+  "cancelled_bookings": 1138,
+  "cancellation_rate": 15.23
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "segment": "Groups"
+  },
+  "total_bookings": 5836,
+  "cancelled_bookings": 2474,
+  "cancellation_rate": 42.39
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "segment": "Aviation"
+  },
+  "total_bookings": 237,
+  "cancelled_bookings": 52,
+  "cancellation_rate": 21.94
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "segment": "Online TA"
+  },
+  "total_bookings": 38748,
+  "cancelled_bookings": 14491,
+  "cancellation_rate": 37.4
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "segment": "Undefined"
+  },
+  "total_bookings": 2,
+  "cancelled_bookings": 2,
+  "cancellation_rate": 100
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "segment": "Groups"
+  },
+  "total_bookings": 13975,
+  "cancelled_bookings": 9623,
+  "cancellation_rate": 68.86
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "segment": "Direct"
+  },
+  "total_bookings": 6093,
+  "cancelled_bookings": 1056,
+  "cancellation_rate": 17.33
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "segment": "Offline TA/TO"
+  },
+  "total_bookings": 16747,
+  "cancelled_bookings": 7173,
+  "cancellation_rate": 42.83
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "segment": "Direct"
+  },
+  "total_bookings": 6513,
+  "cancelled_bookings": 878,
+  "cancellation_rate": 13.48
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "segment": "Corporate"
+  },
+  "total_bookings": 2309,
+  "cancelled_bookings": 351,
+  "cancellation_rate": 15.2
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "segment": "Online TA"
+  },
+  "total_bookings": 17729,
+  "cancelled_bookings": 6248,
+  "cancellation_rate": 35.24
+},
+{
+  "_id": {
+    "hotel": "Resort Hotel",
+    "segment": "Complementary"
+  },
+  "total_bookings": 201,
+  "cancelled_bookings": 33,
+  "cancellation_rate": 16.42
+},
+{
+  "_id": {
+    "hotel": "City Hotel",
+    "segment": "Complementary"
+  },
+  "total_bookings": 542,
+  "cancelled_bookings": 64,
+  "cancellation_rate": 11.81
+}]

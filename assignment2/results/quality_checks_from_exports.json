@@ -1,0 +1,148 @@
+{
+  "source": "Independent verification of actual MongoDB JSON exports; not a fresh MongoDB shell execution.",
+  "raw": {
+    "records": 119390,
+    "missing_by_field": {
+      "hotel": 0,
+      "is_canceled": 0,
+      "lead_time": 0,
+      "arrival_date_year": 0,
+      "arrival_date_month": 0,
+      "arrival_date_week_number": 0,
+      "arrival_date_day_of_month": 0,
+      "stays_in_weekend_nights": 0,
+      "stays_in_week_nights": 0,
+      "adults": 0,
+      "children": 4,
+      "babies": 0,
+      "meal": 0,
+      "country": 488,
+      "market_segment": 0,
+      "distribution_channel": 0,
+      "is_repeated_guest": 0,
+      "previous_cancellations": 0,
+      "previous_bookings_not_canceled": 0,
+      "reserved_room_type": 0,
+      "assigned_room_type": 0,
+      "booking_changes": 0,
+      "deposit_type": 0,
+      "agent": 16340,
+      "company": 112593,
+      "days_in_waiting_list": 0,
+      "customer_type": 0,
+      "adr": 0,
+      "required_car_parking_spaces": 0,
+      "total_of_special_requests": 0,
+      "reservation_status": 0,
+      "reservation_status_date": 0
+    },
+    "duplicate_pattern_groups": 8171,
+    "extra_identical_rows": 31994,
+    "negative_lead_time": 0,
+    "negative_adr": 1,
+    "invalid_cancellation_flag": 0,
+    "negative_weekend_nights": 0,
+    "negative_weekday_nights": 0,
+    "zero_night_bookings": 715,
+    "zero_guest_bookings": 180,
+    "zero_adr": 1959,
+    "max_adr": 5400
+  },
+  "clean": {
+    "records": 119390,
+    "ids_aligned_with_raw": true,
+    "source_fields_changed": {
+      "country": 488,
+      "children": 4
+    },
+    "null_children": 4,
+    "null_total_guests": 4,
+    "unknown_country": 488,
+    "agent_null": 16340,
+    "company_null": 112593,
+    "numeric_non_numeric": {
+      "adr": 0,
+      "lead_time": 0,
+      "total_nights": 0,
+      "total_guests": 4,
+      "children": 4
+    },
+    "min_date": "2015-07-01T00:00:00.000Z",
+    "max_date": "2017-08-31T00:00:00.000Z",
+    "derived_field_mismatches": {
+      "arrival_date": 0,
+      "total_nights": 0,
+      "total_guests": 0,
+      "lead_time_group": 0,
+      "season": 0,
+      "cancellation_eligible": 0,
+      "revenue_eligible": 0,
+      "zero_guest_flag": 0,
+      "negative_adr_flag": 0,
+      "estimated_revenue": 0
+    },
+    "cancellation_eligible": 119390,
+    "revenue_eligible": 74388,
+    "category_values": {
+      "hotel": [
+        "City Hotel",
+        "Resort Hotel"
+      ],
+      "market_segment": [
+        "Aviation",
+        "Complementary",
+        "Corporate",
+        "Direct",
+        "Groups",
+        "Offline TA/TO",
+        "Online TA",
+        "Undefined"
+      ],
+      "deposit_type": [
+        "No Deposit",
+        "Non Refund",
+        "Refundable"
+      ],
+      "reservation_status": [
+        "Canceled",
+        "Check-Out",
+        "No-Show"
+      ],
+      "arrival_date_month": [
+        "April",
+        "August",
+        "December",
+        "February",
+        "January",
+        "July",
+        "June",
+        "March",
+        "May",
+        "November",
+        "October",
+        "September"
+      ],
+      "lead_time_group": [
+        "0-7 days",
+        "31-90 days",
+        "8-30 days",
+        "91+ days"
+      ],
+      "season": [
+        "Autumn",
+        "Spring",
+        "Summer",
+        "Winter"
+      ]
+    }
+  },
+  "reconciliation": {
+    "cancellation_summary_rows": 14,
+    "revenue_summary_rows": 52,
+    "all_group_counts_match": true,
+    "all_group_rates_and_amounts_match_to_cent": true,
+    "sum_summary_revenue": 25986976.03,
+    "sum_summary_eligible_bookings": 74388,
+    "sum_summary_cancellations": 44224
+  }
+}

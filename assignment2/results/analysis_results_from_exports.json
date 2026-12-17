@@ -1,0 +1,1453 @@
+{
+  "source": "Independent computation from exported bookings_clean; original MongoDB summary exports included separately.",
+  "cancellation_overall": [
+    {
+      "total_bookings": 119390,
+      "cancelled_bookings": 44224,
+      "cancellation_rate": 37.04
+    }
+  ],
+  "cancellation_by_hotel": [
+    {
+      "hotel": "City Hotel",
+      "total_bookings": 79330,
+      "cancelled_bookings": 33102,
+      "cancellation_rate": 41.73
+    },
+    {
+      "hotel": "Resort Hotel",
+      "total_bookings": 40060,
+      "cancelled_bookings": 11122,
+      "cancellation_rate": 27.76
+    }
+  ],
+  "cancellation_by_lead_time": [
+    {
+      "lead_time_group": "91+ days",
+      "total_bookings": 51131,
+      "cancelled_bookings": 25898,
+      "cancellation_rate": 50.65
+    },
+    {
+      "lead_time_group": "31-90 days",
+      "total_bookings": 29553,
+      "cancelled_bookings": 11141,
+      "cancellation_rate": 37.7
+    },
+    {
+      "lead_time_group": "8-30 days",
+      "total_bookings": 18960,
+      "cancelled_bookings": 5283,
+      "cancellation_rate": 27.86
+    },
+    {
+      "lead_time_group": "0-7 days",
+      "total_bookings": 19746,
+      "cancelled_bookings": 1902,
+      "cancellation_rate": 9.63
+    }
+  ],
+  "cancellation_by_segment": [
+    {
+      "market_segment": "Undefined",
+      "total_bookings": 2,
+      "cancelled_bookings": 2,
+      "cancellation_rate": 100.0
+    },
+    {
+      "market_segment": "Groups",
+      "total_bookings": 19811,
+      "cancelled_bookings": 12097,
+      "cancellation_rate": 61.06
+    },
+    {
+      "market_segment": "Online TA",
+      "total_bookings": 56477,
+      "cancelled_bookings": 20739,
+      "cancellation_rate": 36.72
+    },
+    {
+      "market_segment": "Offline TA/TO",
+      "total_bookings": 24219,
+      "cancelled_bookings": 8311,
+      "cancellation_rate": 34.32
+    },
+    {
+      "market_segment": "Aviation",
+      "total_bookings": 237,
+      "cancelled_bookings": 52,
+      "cancellation_rate": 21.94
+    },
+    {
+      "market_segment": "Corporate",
+      "total_bookings": 5295,
+      "cancelled_bookings": 992,
+      "cancellation_rate": 18.73
+    },
+    {
+      "market_segment": "Direct",
+      "total_bookings": 12606,
+      "cancelled_bookings": 1934,
+      "cancellation_rate": 15.34
+    },
+    {
+      "market_segment": "Complementary",
+      "total_bookings": 743,
+      "cancelled_bookings": 97,
+      "cancellation_rate": 13.06
+    }
+  ],
+  "cancellation_by_deposit": [
+    {
+      "deposit_type": "Non Refund",
+      "total_bookings": 14587,
+      "cancelled_bookings": 14494,
+      "cancellation_rate": 99.36
+    },
+    {
+      "deposit_type": "No Deposit",
+      "total_bookings": 104641,
+      "cancelled_bookings": 29694,
+      "cancellation_rate": 28.38
+    },
+    {
+      "deposit_type": "Refundable",
+      "total_bookings": 162,
+      "cancelled_bookings": 36,
+      "cancellation_rate": 22.22
+    }
+  ],
+  "cancellation_by_hotel_segment": [
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Undefined",
+      "total_bookings": 2,
+      "cancelled_bookings": 2,
+      "cancellation_rate": 100.0
+    },
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Groups",
+      "total_bookings": 13975,
+      "cancelled_bookings": 9623,
+      "cancellation_rate": 68.86
+    },
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Offline TA/TO",
+      "total_bookings": 16747,
+      "cancelled_bookings": 7173,
+      "cancellation_rate": 42.83
+    },
+    {
+      "hotel": "Resort Hotel",
+      "market_segment": "Groups",
+      "total_bookings": 5836,
+      "cancelled_bookings": 2474,
+      "cancellation_rate": 42.39
+    },
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Online TA",
+      "total_bookings": 38748,
+      "cancelled_bookings": 14491,
+      "cancellation_rate": 37.4
+    },
+    {
+      "hotel": "Resort Hotel",
+      "market_segment": "Online TA",
+      "total_bookings": 17729,
+      "cancelled_bookings": 6248,
+      "cancellation_rate": 35.24
+    },
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Aviation",
+      "total_bookings": 237,
+      "cancelled_bookings": 52,
+      "cancellation_rate": 21.94
+    },
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Corporate",
+      "total_bookings": 2986,
+      "cancelled_bookings": 641,
+      "cancellation_rate": 21.47
+    },
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Direct",
+      "total_bookings": 6093,
+      "cancelled_bookings": 1056,
+      "cancellation_rate": 17.33
+    },
+    {
+      "hotel": "Resort Hotel",
+      "market_segment": "Complementary",
+      "total_bookings": 201,
+      "cancelled_bookings": 33,
+      "cancellation_rate": 16.42
+    },
+    {
+      "hotel": "Resort Hotel",
+      "market_segment": "Offline TA/TO",
+      "total_bookings": 7472,
+      "cancelled_bookings": 1138,
+      "cancellation_rate": 15.23
+    },
+    {
+      "hotel": "Resort Hotel",
+      "market_segment": "Corporate",
+      "total_bookings": 2309,
+      "cancelled_bookings": 351,
+      "cancellation_rate": 15.2
+    },
+    {
+      "hotel": "Resort Hotel",
+      "market_segment": "Direct",
+      "total_bookings": 6513,
+      "cancelled_bookings": 878,
+      "cancellation_rate": 13.48
+    },
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Complementary",
+      "total_bookings": 542,
+      "cancelled_bookings": 64,
+      "cancellation_rate": 11.81
+    }
+  ],
+  "cancellation_high_volume_groups": [
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Groups",
+      "lead_time_group": "91+ days",
+      "total_bookings": 9576,
+      "cancelled_bookings": 7499,
+      "cancellation_rate": 78.31
+    },
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Corporate",
+      "lead_time_group": "91+ days",
+      "total_bookings": 263,
+      "cancelled_bookings": 168,
+      "cancellation_rate": 63.88
+    },
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Groups",
+      "lead_time_group": "31-90 days",
+      "total_bookings": 2985,
+      "cancelled_bookings": 1643,
+      "cancellation_rate": 55.04
+    },
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Offline TA/TO",
+      "lead_time_group": "91+ days",
+      "total_bookings": 9632,
+      "cancelled_bookings": 5054,
+      "cancellation_rate": 52.47
+    },
+    {
+      "hotel": "Resort Hotel",
+      "market_segment": "Online TA",
+      "lead_time_group": "91+ days",
+      "total_bookings": 6431,
+      "cancelled_bookings": 3324,
+      "cancellation_rate": 51.69
+    },
+    {
+      "hotel": "Resort Hotel",
+      "market_segment": "Groups",
+      "lead_time_group": "91+ days",
+      "total_bookings": 4048,
+      "cancelled_bookings": 1881,
+      "cancellation_rate": 46.47
+    },
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Online TA",
+      "lead_time_group": "91+ days",
+      "total_bookings": 14317,
+      "cancelled_bookings": 6598,
+      "cancellation_rate": 46.09
+    },
+    {
+      "hotel": "Resort Hotel",
+      "market_segment": "Groups",
+      "lead_time_group": "31-90 days",
+      "total_bookings": 965,
+      "cancelled_bookings": 423,
+      "cancellation_rate": 43.83
+    },
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Corporate",
+      "lead_time_group": "31-90 days",
+      "total_bookings": 488,
+      "cancelled_bookings": 196,
+      "cancellation_rate": 40.16
+    },
+    {
+      "hotel": "City Hotel",
+      "market_segment": "Online TA",
+      "lead_time_group": "31-90 days",
+      "total_bookings": 11770,
+      "cancelled_bookings": 4669,
+      "cancellation_rate": 39.67
+    }
+  ],
+  "revenue_overall": [
+    {
+      "completed_bookings": 74388,
+      "total_revenue": 25986976.03,
+      "average_adr": 101.01,
+      "total_nights": 254282,
+      "average_stay": 3.42,
+      "average_revenue_per_booking": 349.34
+    }
+  ],
+  "revenue_by_hotel": [
+    {
+      "hotel": "City Hotel",
+      "completed_bookings": 45833,
+      "total_revenue": 14385342.0,
+      "average_adr": 106.62,
+      "total_nights": 134468,
+      "average_stay": 2.93,
+      "average_revenue_per_booking": 313.86
+    },
+    {
+      "hotel": "Resort Hotel",
+      "completed_bookings": 28555,
+      "total_revenue": 11601634.03,
+      "average_adr": 92.01,
+      "total_nights": 119814,
+      "average_stay": 4.2,
+      "average_revenue_per_booking": 406.29
+    }
+  ],
+  "revenue_by_segment": [
+    {
+      "market_segment": "Online TA",
+      "completed_bookings": 35406,
+      "total_revenue": 13707139.09,
+      "average_adr": 114.9,
+      "total_nights": 118722,
+      "average_stay": 3.35,
+      "average_revenue_per_booking": 387.14
+    },
+    {
+      "market_segment": "Offline TA/TO",
+      "completed_bookings": 15748,
+      "total_revenue": 5659291.94,
+      "average_adr": 84.26,
+      "total_nights": 67740,
+      "average_stay": 4.3,
+      "average_revenue_per_booking": 359.37
+    },
+    {
+      "market_segment": "Direct",
+      "completed_bookings": 10519,
+      "total_revenue": 4097842.4,
+      "average_adr": 115.49,
+      "total_nights": 32714,
+      "average_stay": 3.11,
+      "average_revenue_per_booking": 389.57
+    },
+    {
+      "market_segment": "Groups",
+      "completed_bookings": 7665,
+      "total_revenue": 1869129.52,
+      "average_adr": 77.62,
+      "total_nights": 24819,
+      "average_stay": 3.24,
+      "average_revenue_per_booking": 243.85
+    },
+    {
+      "market_segment": "Corporate",
+      "completed_bookings": 4242,
+      "total_revenue": 577892.19,
+      "average_adr": 68.07,
+      "total_nights": 8509,
+      "average_stay": 2.01,
+      "average_revenue_per_booking": 136.23
+    },
+    {
+      "market_segment": "Aviation",
+      "completed_bookings": 180,
+      "total_revenue": 70868.36,
+      "average_adr": 102.25,
+      "total_nights": 692,
+      "average_stay": 3.84,
+      "average_revenue_per_booking": 393.71
+    },
+    {
+      "market_segment": "Complementary",
+      "completed_bookings": 628,
+      "total_revenue": 4812.53,
+      "average_adr": 3.17,
+      "total_nights": 1086,
+      "average_stay": 1.73,
+      "average_revenue_per_booking": 7.66
+    }
+  ],
+  "revenue_by_hotel_month": [
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "August",
+      "completed_bookings": 1103,
+      "total_revenue": 1084751.27,
+      "average_adr": 202.42,
+      "total_nights": 5564,
+      "average_stay": 5.04,
+      "average_revenue_per_booking": 983.46
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "August",
+      "completed_bookings": 1094,
+      "total_revenue": 1001850.12,
+      "average_adr": 189.3,
+      "total_nights": 5674,
+      "average_stay": 5.19,
+      "average_revenue_per_booking": 915.77
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "July",
+      "completed_bookings": 1084,
+      "total_revenue": 954500.86,
+      "average_adr": 172.96,
+      "total_nights": 5597,
+      "average_stay": 5.16,
+      "average_revenue_per_booking": 880.54
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "August",
+      "completed_bookings": 1998,
+      "total_revenue": 885430.33,
+      "average_adr": 137.87,
+      "total_nights": 6571,
+      "average_stay": 3.29,
+      "average_revenue_per_booking": 443.16
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "May",
+      "completed_bookings": 2328,
+      "total_revenue": 876838.41,
+      "average_adr": 131.99,
+      "total_nights": 6607,
+      "average_stay": 2.84,
+      "average_revenue_per_booking": 376.65
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "July",
+      "completed_bookings": 2230,
+      "total_revenue": 862229.75,
+      "average_adr": 125.57,
+      "total_nights": 6861,
+      "average_stay": 3.08,
+      "average_revenue_per_booking": 386.65
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2015,
+      "arrival_date_month": "August",
+      "completed_bookings": 1026,
+      "total_revenue": 852455.22,
+      "average_adr": 155.78,
+      "total_nights": 5608,
+      "average_stay": 5.47,
+      "average_revenue_per_booking": 830.85
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "June",
+      "completed_bookings": 2153,
+      "total_revenue": 832834.32,
+      "average_adr": 129.16,
+      "total_nights": 6405,
+      "average_stay": 2.97,
+      "average_revenue_per_booking": 386.83
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "August",
+      "completed_bookings": 2115,
+      "total_revenue": 805804.03,
+      "average_adr": 122.67,
+      "total_nights": 6744,
+      "average_stay": 3.19,
+      "average_revenue_per_booking": 380.99
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "April",
+      "completed_bookings": 1988,
+      "total_revenue": 790842.45,
+      "average_adr": 124.81,
+      "total_nights": 6339,
+      "average_stay": 3.19,
+      "average_revenue_per_booking": 397.81
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "July",
+      "completed_bookings": 972,
+      "total_revenue": 780924.53,
+      "average_adr": 155.31,
+      "total_nights": 5340,
+      "average_stay": 5.49,
+      "average_revenue_per_booking": 803.42
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "September",
+      "completed_bookings": 2295,
+      "total_revenue": 770081.0,
+      "average_adr": 120.87,
+      "total_nights": 6407,
+      "average_stay": 2.79,
+      "average_revenue_per_booking": 335.55
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "July",
+      "completed_bookings": 2069,
+      "total_revenue": 743551.81,
+      "average_adr": 115.35,
+      "total_nights": 6600,
+      "average_stay": 3.19,
+      "average_revenue_per_booking": 359.38
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "October",
+      "completed_bookings": 2239,
+      "total_revenue": 719643.48,
+      "average_adr": 112.1,
+      "total_nights": 6458,
+      "average_stay": 2.88,
+      "average_revenue_per_booking": 321.41
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "May",
+      "completed_bookings": 2204,
+      "total_revenue": 691974.92,
+      "average_adr": 110.69,
+      "total_nights": 6256,
+      "average_stay": 2.84,
+      "average_revenue_per_booking": 313.96
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2015,
+      "arrival_date_month": "July",
+      "completed_bookings": 1041,
+      "total_revenue": 678694.1,
+      "average_adr": 127.27,
+      "total_nights": 5375,
+      "average_stay": 5.16,
+      "average_revenue_per_booking": 651.96
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "June",
+      "completed_bookings": 2195,
+      "total_revenue": 634281.95,
+      "average_adr": 107.34,
+      "total_nights": 5851,
+      "average_stay": 2.67,
+      "average_revenue_per_booking": 288.97
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "June",
+      "completed_bookings": 1041,
+      "total_revenue": 604903.82,
+      "average_adr": 117.57,
+      "total_nights": 5318,
+      "average_stay": 5.11,
+      "average_revenue_per_booking": 581.08
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2015,
+      "arrival_date_month": "September",
+      "completed_bookings": 1974,
+      "total_revenue": 588544.97,
+      "average_adr": 104.17,
+      "total_nights": 5467,
+      "average_stay": 2.77,
+      "average_revenue_per_booking": 298.15
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "March",
+      "completed_bookings": 2106,
+      "total_revenue": 585675.11,
+      "average_adr": 93.5,
+      "total_nights": 6331,
+      "average_stay": 3.01,
+      "average_revenue_per_booking": 278.1
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "April",
+      "completed_bookings": 2012,
+      "total_revenue": 578236.36,
+      "average_adr": 99.83,
+      "total_nights": 5784,
+      "average_stay": 2.87,
+      "average_revenue_per_booking": 287.39
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2015,
+      "arrival_date_month": "October",
+      "completed_bookings": 2047,
+      "total_revenue": 521369.65,
+      "average_adr": 92.96,
+      "total_nights": 5560,
+      "average_stay": 2.72,
+      "average_revenue_per_booking": 254.7
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "September",
+      "completed_bookings": 1063,
+      "total_revenue": 518866.35,
+      "average_adr": 104.74,
+      "total_nights": 5432,
+      "average_stay": 5.11,
+      "average_revenue_per_booking": 488.12
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "March",
+      "completed_bookings": 1921,
+      "total_revenue": 510550.81,
+      "average_adr": 88.58,
+      "total_nights": 5809,
+      "average_stay": 3.02,
+      "average_revenue_per_booking": 265.77
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "June",
+      "completed_bookings": 970,
+      "total_revenue": 510518.43,
+      "average_adr": 100.57,
+      "total_nights": 5546,
+      "average_stay": 5.72,
+      "average_revenue_per_booking": 526.31
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "November",
+      "completed_bookings": 1725,
+      "total_revenue": 494472.78,
+      "average_adr": 96.23,
+      "total_nights": 5104,
+      "average_stay": 2.96,
+      "average_revenue_per_booking": 286.65
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2015,
+      "arrival_date_month": "September",
+      "completed_bookings": 1031,
+      "total_revenue": 466075.7,
+      "average_adr": 88.58,
+      "total_nights": 5564,
+      "average_stay": 5.4,
+      "average_revenue_per_booking": 452.06
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "February",
+      "completed_bookings": 1602,
+      "total_revenue": 449260.99,
+      "average_adr": 90.98,
+      "total_nights": 4891,
+      "average_stay": 3.05,
+      "average_revenue_per_booking": 280.44
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "May",
+      "completed_bookings": 1202,
+      "total_revenue": 444897.6,
+      "average_adr": 83.47,
+      "total_nights": 5352,
+      "average_stay": 4.45,
+      "average_revenue_per_booking": 370.13
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "December",
+      "completed_bookings": 1391,
+      "total_revenue": 413031.66,
+      "average_adr": 96.2,
+      "total_nights": 4265,
+      "average_stay": 3.07,
+      "average_revenue_per_booking": 296.93
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "April",
+      "completed_bookings": 1202,
+      "total_revenue": 412423.65,
+      "average_adr": 85.92,
+      "total_nights": 4905,
+      "average_stay": 4.08,
+      "average_revenue_per_booking": 343.11
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "May",
+      "completed_bookings": 1295,
+      "total_revenue": 380692.27,
+      "average_adr": 72.59,
+      "total_nights": 5376,
+      "average_stay": 4.15,
+      "average_revenue_per_booking": 293.97
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "October",
+      "completed_bookings": 1396,
+      "total_revenue": 352458.36,
+      "average_adr": 66.63,
+      "total_nights": 5289,
+      "average_stay": 3.79,
+      "average_revenue_per_booking": 252.48
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "January",
+      "completed_bookings": 1314,
+      "total_revenue": 352313.25,
+      "average_adr": 87.85,
+      "total_nights": 3948,
+      "average_stay": 3.0,
+      "average_revenue_per_booking": 268.12
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "February",
+      "completed_bookings": 1422,
+      "total_revenue": 318750.98,
+      "average_adr": 83.14,
+      "total_nights": 3857,
+      "average_stay": 2.71,
+      "average_revenue_per_booking": 224.16
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "April",
+      "completed_bookings": 1328,
+      "total_revenue": 317536.26,
+      "average_adr": 67.91,
+      "total_nights": 4736,
+      "average_stay": 3.57,
+      "average_revenue_per_booking": 239.11
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "March",
+      "completed_bookings": 1156,
+      "total_revenue": 298800.66,
+      "average_adr": 58.88,
+      "total_nights": 5107,
+      "average_stay": 4.42,
+      "average_revenue_per_booking": 258.48
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2015,
+      "arrival_date_month": "August",
+      "completed_bookings": 1239,
+      "total_revenue": 285197.49,
+      "average_adr": 82.33,
+      "total_nights": 3500,
+      "average_stay": 2.82,
+      "average_revenue_per_booking": 230.18
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2015,
+      "arrival_date_month": "October",
+      "completed_bookings": 1137,
+      "total_revenue": 263345.23,
+      "average_adr": 58.1,
+      "total_nights": 4465,
+      "average_stay": 3.93,
+      "average_revenue_per_booking": 231.61
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "March",
+      "completed_bookings": 1386,
+      "total_revenue": 256759.57,
+      "average_adr": 56.73,
+      "total_nights": 4409,
+      "average_stay": 3.18,
+      "average_revenue_per_booking": 185.25
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "December",
+      "completed_bookings": 1027,
+      "total_revenue": 244487.39,
+      "average_adr": 73.38,
+      "total_nights": 3329,
+      "average_stay": 3.24,
+      "average_revenue_per_booking": 238.06
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2015,
+      "arrival_date_month": "December",
+      "completed_bookings": 969,
+      "total_revenue": 228337.4,
+      "average_adr": 78.76,
+      "total_nights": 2823,
+      "average_stay": 2.91,
+      "average_revenue_per_booking": 235.64
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "February",
+      "completed_bookings": 1185,
+      "total_revenue": 213572.62,
+      "average_adr": 57.02,
+      "total_nights": 3819,
+      "average_stay": 3.22,
+      "average_revenue_per_booking": 180.23
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2015,
+      "arrival_date_month": "December",
+      "completed_bookings": 935,
+      "total_revenue": 201184.17,
+      "average_adr": 66.75,
+      "total_nights": 2875,
+      "average_stay": 3.07,
+      "average_revenue_per_booking": 215.17
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "November",
+      "completed_bookings": 1040,
+      "total_revenue": 192628.72,
+      "average_adr": 51.87,
+      "total_nights": 3713,
+      "average_stay": 3.57,
+      "average_revenue_per_booking": 185.22
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2015,
+      "arrival_date_month": "November",
+      "completed_bookings": 924,
+      "total_revenue": 191210.34,
+      "average_adr": 72.15,
+      "total_nights": 2652,
+      "average_stay": 2.87,
+      "average_revenue_per_booking": 206.94
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "January",
+      "completed_bookings": 919,
+      "total_revenue": 175232.07,
+      "average_adr": 75.87,
+      "total_nights": 2289,
+      "average_stay": 2.49,
+      "average_revenue_per_booking": 190.68
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "February",
+      "completed_bookings": 1103,
+      "total_revenue": 165082.12,
+      "average_adr": 52.04,
+      "total_nights": 3176,
+      "average_stay": 2.88,
+      "average_revenue_per_booking": 149.67
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2017,
+      "arrival_date_month": "January",
+      "completed_bookings": 1087,
+      "total_revenue": 159454.55,
+      "average_adr": 51.79,
+      "total_nights": 3079,
+      "average_stay": 2.83,
+      "average_revenue_per_booking": 146.69
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2015,
+      "arrival_date_month": "November",
+      "completed_bookings": 903,
+      "total_revenue": 155481.15,
+      "average_adr": 46.79,
+      "total_nights": 3220,
+      "average_stay": 3.57,
+      "average_revenue_per_booking": 172.18
+    },
+    {
+      "hotel": "Resort Hotel",
+      "arrival_date_year": 2016,
+      "arrival_date_month": "January",
+      "completed_bookings": 748,
+      "total_revenue": 89289.31,
+      "average_adr": 46.39,
+      "total_nights": 1946,
+      "average_stay": 2.6,
+      "average_revenue_per_booking": 119.37
+    },
+    {
+      "hotel": "City Hotel",
+      "arrival_date_year": 2015,
+      "arrival_date_month": "July",
+      "completed_bookings": 454,
+      "total_revenue": 79645.69,
+      "average_adr": 74.4,
+      "total_nights": 1089,
+      "average_stay": 2.4,
+      "average_revenue_per_booking": 175.43
+    }
+  ],
+  "revenue_by_month": [
+    {
+      "arrival_date_year": 2015,
+      "arrival_date_month": "July",
+      "completed_bookings": 1495,
+      "total_revenue": 758339.79,
+      "average_adr": 111.21,
+      "total_nights": 6464,
+      "average_stay": 4.32,
+      "average_revenue_per_booking": 507.25
+    },
+    {
+      "arrival_date_year": 2015,
+      "arrival_date_month": "August",
+      "completed_bookings": 2265,
+      "total_revenue": 1137652.71,
+      "average_adr": 115.6,
+      "total_nights": 9108,
+      "average_stay": 4.02,
+      "average_revenue_per_booking": 502.27
+    },
+    {
+      "arrival_date_year": 2015,
+      "arrival_date_month": "September",
+      "completed_bookings": 3005,
+      "total_revenue": 1054620.67,
+      "average_adr": 98.82,
+      "total_nights": 11031,
+      "average_stay": 3.67,
+      "average_revenue_per_booking": 350.96
+    },
+    {
+      "arrival_date_year": 2015,
+      "arrival_date_month": "October",
+      "completed_bookings": 3184,
+      "total_revenue": 784714.88,
+      "average_adr": 80.51,
+      "total_nights": 10025,
+      "average_stay": 3.15,
+      "average_revenue_per_booking": 246.46
+    },
+    {
+      "arrival_date_year": 2015,
+      "arrival_date_month": "November",
+      "completed_bookings": 1827,
+      "total_revenue": 346691.49,
+      "average_adr": 59.61,
+      "total_nights": 5872,
+      "average_stay": 3.21,
+      "average_revenue_per_booking": 189.76
+    },
+    {
+      "arrival_date_year": 2015,
+      "arrival_date_month": "December",
+      "completed_bookings": 1904,
+      "total_revenue": 429521.57,
+      "average_adr": 72.86,
+      "total_nights": 5698,
+      "average_stay": 2.99,
+      "average_revenue_per_booking": 225.59
+    },
+    {
+      "arrival_date_year": 2016,
+      "arrival_date_month": "January",
+      "completed_bookings": 1667,
+      "total_revenue": 264521.38,
+      "average_adr": 62.64,
+      "total_nights": 4235,
+      "average_stay": 2.54,
+      "average_revenue_per_booking": 158.68
+    },
+    {
+      "arrival_date_year": 2016,
+      "arrival_date_month": "February",
+      "completed_bookings": 2525,
+      "total_revenue": 483833.1,
+      "average_adr": 69.56,
+      "total_nights": 7033,
+      "average_stay": 2.79,
+      "average_revenue_per_booking": 191.62
+    },
+    {
+      "arrival_date_year": 2016,
+      "arrival_date_month": "March",
+      "completed_bookings": 3307,
+      "total_revenue": 767310.38,
+      "average_adr": 75.23,
+      "total_nights": 10218,
+      "average_stay": 3.09,
+      "average_revenue_per_booking": 232.03
+    },
+    {
+      "arrival_date_year": 2016,
+      "arrival_date_month": "April",
+      "completed_bookings": 3340,
+      "total_revenue": 895772.62,
+      "average_adr": 87.14,
+      "total_nights": 10520,
+      "average_stay": 3.15,
+      "average_revenue_per_booking": 268.2
+    },
+    {
+      "arrival_date_year": 2016,
+      "arrival_date_month": "May",
+      "completed_bookings": 3499,
+      "total_revenue": 1072667.19,
+      "average_adr": 96.59,
+      "total_nights": 11632,
+      "average_stay": 3.32,
+      "average_revenue_per_booking": 306.56
+    },
+    {
+      "arrival_date_year": 2016,
+      "arrival_date_month": "June",
+      "completed_bookings": 3165,
+      "total_revenue": 1144800.38,
+      "average_adr": 105.27,
+      "total_nights": 11397,
+      "average_stay": 3.6,
+      "average_revenue_per_booking": 361.71
+    },
+    {
+      "arrival_date_year": 2016,
+      "arrival_date_month": "July",
+      "completed_bookings": 3041,
+      "total_revenue": 1524476.34,
+      "average_adr": 128.12,
+      "total_nights": 11940,
+      "average_stay": 3.93,
+      "average_revenue_per_booking": 501.31
+    },
+    {
+      "arrival_date_year": 2016,
+      "arrival_date_month": "August",
+      "completed_bookings": 3209,
+      "total_revenue": 1807654.15,
+      "average_adr": 145.39,
+      "total_nights": 12418,
+      "average_stay": 3.87,
+      "average_revenue_per_booking": 563.31
+    },
+    {
+      "arrival_date_year": 2016,
+      "arrival_date_month": "September",
+      "completed_bookings": 3358,
+      "total_revenue": 1288947.35,
+      "average_adr": 115.77,
+      "total_nights": 11839,
+      "average_stay": 3.53,
+      "average_revenue_per_booking": 383.84
+    },
+    {
+      "arrival_date_year": 2016,
+      "arrival_date_month": "October",
+      "completed_bookings": 3635,
+      "total_revenue": 1072101.84,
+      "average_adr": 94.64,
+      "total_nights": 11747,
+      "average_stay": 3.23,
+      "average_revenue_per_booking": 294.94
+    },
+    {
+      "arrival_date_year": 2016,
+      "arrival_date_month": "November",
+      "completed_bookings": 2765,
+      "total_revenue": 687101.5,
+      "average_adr": 79.55,
+      "total_nights": 8817,
+      "average_stay": 3.19,
+      "average_revenue_per_booking": 248.5
+    },
+    {
+      "arrival_date_year": 2016,
+      "arrival_date_month": "December",
+      "completed_bookings": 2418,
+      "total_revenue": 657519.05,
+      "average_adr": 86.51,
+      "total_nights": 7594,
+      "average_stay": 3.14,
+      "average_revenue_per_booking": 271.93
+    },
+    {
+      "arrival_date_year": 2017,
+      "arrival_date_month": "January",
+      "completed_bookings": 2401,
+      "total_revenue": 511767.8,
+      "average_adr": 71.52,
+      "total_nights": 7027,
+      "average_stay": 2.93,
+      "average_revenue_per_booking": 213.15
+    },
+    {
+      "arrival_date_year": 2017,
+      "arrival_date_month": "February",
+      "completed_bookings": 2787,
+      "total_revenue": 662833.61,
+      "average_adr": 76.54,
+      "total_nights": 8710,
+      "average_stay": 3.13,
+      "average_revenue_per_booking": 237.83
+    },
+    {
+      "arrival_date_year": 2017,
+      "arrival_date_month": "March",
+      "completed_bookings": 3262,
+      "total_revenue": 884475.77,
+      "average_adr": 81.23,
+      "total_nights": 11438,
+      "average_stay": 3.51,
+      "average_revenue_per_booking": 271.15
+    },
+    {
+      "arrival_date_year": 2017,
+      "arrival_date_month": "April",
+      "completed_bookings": 3190,
+      "total_revenue": 1203266.1,
+      "average_adr": 110.15,
+      "total_nights": 11244,
+      "average_stay": 3.52,
+      "average_revenue_per_booking": 377.2
+    },
+    {
+      "arrival_date_year": 2017,
+      "arrival_date_month": "May",
+      "completed_bookings": 3530,
+      "total_revenue": 1321736.01,
+      "average_adr": 115.46,
+      "total_nights": 11959,
+      "average_stay": 3.39,
+      "average_revenue_per_booking": 374.43
+    },
+    {
+      "arrival_date_year": 2017,
+      "arrival_date_month": "June",
+      "completed_bookings": 3194,
+      "total_revenue": 1437738.14,
+      "average_adr": 125.38,
+      "total_nights": 11723,
+      "average_stay": 3.67,
+      "average_revenue_per_booking": 450.14
+    },
+    {
+      "arrival_date_year": 2017,
+      "arrival_date_month": "July",
+      "completed_bookings": 3314,
+      "total_revenue": 1816730.61,
+      "average_adr": 141.07,
+      "total_nights": 12458,
+      "average_stay": 3.76,
+      "average_revenue_per_booking": 548.2
+    },
+    {
+      "arrival_date_year": 2017,
+      "arrival_date_month": "August",
+      "completed_bookings": 3101,
+      "total_revenue": 1970181.6,
+      "average_adr": 160.83,
+      "total_nights": 12135,
+      "average_stay": 3.91,
+      "average_revenue_per_booking": 635.34
+    }
+  ],
+  "revenue_by_season_2016": [
+    {
+      "season": "Summer",
+      "completed_bookings": 9415,
+      "total_revenue": 4476930.87,
+      "average_adr": 126.32,
+      "total_nights": 35755,
+      "average_stay": 3.8,
+      "average_revenue_per_booking": 475.51
+    },
+    {
+      "season": "Autumn",
+      "completed_bookings": 9758,
+      "total_revenue": 3048150.69,
+      "average_adr": 97.63,
+      "total_nights": 32403,
+      "average_stay": 3.32,
+      "average_revenue_per_booking": 312.37
+    },
+    {
+      "season": "Spring",
+      "completed_bookings": 10146,
+      "total_revenue": 2735750.19,
+      "average_adr": 86.52,
+      "total_nights": 32370,
+      "average_stay": 3.19,
+      "average_revenue_per_booking": 269.64
+    },
+    {
+      "season": "Winter",
+      "completed_bookings": 6610,
+      "total_revenue": 1405873.53,
+      "average_adr": 74.01,
+      "total_nights": 18862,
+      "average_stay": 2.85,
+      "average_revenue_per_booking": 212.69
+    }
+  ],
+  "revenue_by_hotel_season_2016": [
+    {
+      "hotel": "Resort Hotel",
+      "season": "Summer",
+      "completed_bookings": 3036,
+      "total_revenue": 2293293.08,
+      "average_adr": 150.07,
+      "total_nights": 16560,
+      "average_stay": 5.45,
+      "average_revenue_per_booking": 755.37
+    },
+    {
+      "hotel": "City Hotel",
+      "season": "Summer",
+      "completed_bookings": 6379,
+      "total_revenue": 2183637.79,
+      "average_adr": 115.02,
+      "total_nights": 19195,
+      "average_stay": 3.01,
+      "average_revenue_per_booking": 342.32
+    },
+    {
+      "hotel": "City Hotel",
+      "season": "Autumn",
+      "completed_bookings": 6259,
+      "total_revenue": 1984197.26,
+      "average_adr": 110.94,
+      "total_nights": 17969,
+      "average_stay": 2.87,
+      "average_revenue_per_booking": 317.02
+    },
+    {
+      "hotel": "City Hotel",
+      "season": "Spring",
+      "completed_bookings": 6137,
+      "total_revenue": 1780762.09,
+      "average_adr": 100.21,
+      "total_nights": 17849,
+      "average_stay": 2.91,
+      "average_revenue_per_booking": 290.17
+    },
+    {
+      "hotel": "Resort Hotel",
+      "season": "Autumn",
+      "completed_bookings": 3499,
+      "total_revenue": 1063953.43,
+      "average_adr": 73.82,
+      "total_nights": 14434,
+      "average_stay": 4.13,
+      "average_revenue_per_booking": 304.07
+    },
+    {
+      "hotel": "Resort Hotel",
+      "season": "Spring",
+      "completed_bookings": 4009,
+      "total_revenue": 954988.1,
+      "average_adr": 65.56,
+      "total_nights": 14521,
+      "average_stay": 3.62,
+      "average_revenue_per_booking": 238.21
+    },
+    {
+      "hotel": "City Hotel",
+      "season": "Winter",
+      "completed_bookings": 3732,
+      "total_revenue": 907014.71,
+      "average_adr": 86.22,
+      "total_nights": 10411,
+      "average_stay": 2.79,
+      "average_revenue_per_booking": 243.04
+    },
+    {
+      "hotel": "Resort Hotel",
+      "season": "Winter",
+      "completed_bookings": 2878,
+      "total_revenue": 498858.82,
+      "average_adr": 58.19,
+      "total_nights": 8451,
+      "average_stay": 2.94,
+      "average_revenue_per_booking": 173.34
+    }
+  ],
+  "revenue_top_countries": [
+    {
+      "country": "PRT",
+      "completed_bookings": 20449,
+      "total_revenue": 5540431.72,
+      "average_adr": 93.06,
+      "total_nights": 52554,
+      "average_stay": 2.57,
+      "average_revenue_per_booking": 270.94
+    },
+    {
+      "country": "GBR",
+      "completed_bookings": 9643,
+      "total_revenue": 4110896.61,
+      "average_adr": 90.76,
+      "total_nights": 48071,
+      "average_stay": 4.99,
+      "average_revenue_per_booking": 426.31
+    },
+    {
+      "country": "FRA",
+      "completed_bookings": 8457,
+      "total_revenue": 3098418.27,
+      "average_adr": 106.04,
+      "total_nights": 29254,
+      "average_stay": 3.46,
+      "average_revenue_per_booking": 366.37
+    },
+    {
+      "country": "ESP",
+      "completed_bookings": 6368,
+      "total_revenue": 2246305.29,
+      "average_adr": 110.69,
+      "total_nights": 18985,
+      "average_stay": 2.98,
+      "average_revenue_per_booking": 352.75
+    },
+    {
+      "country": "DEU",
+      "completed_bookings": 6067,
+      "total_revenue": 2068219.65,
+      "average_adr": 101.29,
+      "total_nights": 21153,
+      "average_stay": 3.49,
+      "average_revenue_per_booking": 340.9
+    },
+    {
+      "country": "IRL",
+      "completed_bookings": 2541,
+      "total_revenue": 1240002.35,
+      "average_adr": 94.77,
+      "total_nights": 13394,
+      "average_stay": 5.27,
+      "average_revenue_per_booking": 488.0
+    },
+    {
+      "country": "ITA",
+      "completed_bookings": 2424,
+      "total_revenue": 866439.42,
+      "average_adr": 111.17,
+      "total_nights": 7693,
+      "average_stay": 3.17,
+      "average_revenue_per_booking": 357.44
+    },
+    {
+      "country": "BEL",
+      "completed_bookings": 1865,
+      "total_revenue": 759145.06,
+      "average_adr": 111.66,
+      "total_nights": 6852,
+      "average_stay": 3.67,
+      "average_revenue_per_booking": 407.05
+    },
+    {
+      "country": "NLD",
+      "completed_bookings": 1714,
+      "total_revenue": 631636.11,
+      "average_adr": 105.19,
+      "total_nights": 6309,
+      "average_stay": 3.68,
+      "average_revenue_per_booking": 368.52
+    },
+    {
+      "country": "CHE",
+      "completed_bookings": 1296,
+      "total_revenue": 547591.16,
+      "average_adr": 117.4,
+      "total_nights": 4571,
+      "average_stay": 3.53,
+      "average_revenue_per_booking": 422.52
+    }
+  ],
+  "sensitivity": {
+    "original_records": 119390,
+    "distinct_patterns": 87396,
+    "original_cancel_rate": 37.04,
+    "distinct_pattern_cancel_rate": 27.49,
+    "adr_over_500_eligible": 2,
+    "revenue_without_adr_over_500": 25985958.03
+  }
+}
