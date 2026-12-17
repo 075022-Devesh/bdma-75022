@@ -1,7 +1,13 @@
 # Assignment 1 — MongoDB Basics & Data Preparation
 
 **E-Commerce Order and Inventory Management System**  
-BDMA | Individual assignment | 15 marks
+BDMA | Individual assignment | 15 marks  
+**Author: Devesh Kanyal | Roll No. 075022**
+
+## Submission report
+- [One-page report (PDF)](075022_DeveshKanyal_Assignment1_Report.pdf)
+- [Editable report (Word)](075022_DeveshKanyal_Assignment1_Report.docx)
+
 
 ## Goal
 Create a comprehensible synthetic retail dataset, explain the document model, detect and repair quality problems, and demonstrate native MongoDB queries using actual exported data.
@@ -53,4 +59,4 @@ Course instructions: https://adityadua.com/BDMA/assignments.html (Assignment 1, 
 
 AI assistance: ChatGPT assisted with dataset generation, MongoDB query writing, validation of exports and documentation; I remain responsible for verifying and explaining every output.
 
-Do not commit credentials, connection exports, or `.env`. Place this folder at `assignment1/` in the individual BDMA GitHub repository (e.g. `bdma-75022`). Submit the accessible repository link through LMS by the class-announced deadline.
+Do not commit credentials, connection exports, or `.env`. Place this folder at `assignment1/` in the individual BDMA GitHub repository (e.g. `bdma-75022`). Submit the assignment-folder link in the class submission Google Sheet.

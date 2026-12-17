@@ -1,6 +1,12 @@
 # Assignment 2 — Hotel Booking Demand Analysis
 
-**BDMA individual assignment (roll no. 75022) | NoSQL / MongoDB Atlas and Compass**
+**BDMA individual assignment | NoSQL / MongoDB Atlas and Compass**  
+**Author: Devesh Kanyal | Roll No. 075022**
+
+## Submission report
+- [One-page report (PDF)](075022_DeveshKanyal_Assignment2_Report.pdf)
+- [Editable report (Word)](075022_DeveshKanyal_Assignment2_Report.docx)
+
 
 This analysis uses 119,390 de-identified historic booking records across two hotels (July 2015–August 2017). The two business problems are cancellation-risk management and estimated accommodation-revenue planning.
 
@@ -48,6 +54,6 @@ The two actual MongoDB summary exports contain 14 hotel/segment cancellation gro
 
 The existing MongoDB screenshots and the two original JSON summary exports are authentic. The remaining results were independently calculated from all exported documents, not fabricated shell logs. The updated mongosh scripts have JavaScript syntax checks and their intended result logic was validated against the full exports; a fresh live Atlas execution of the reconstructed scripts and optional index benchmark has not been performed here. See [verification notes](results/verification_notes.md).
 
-The report, slides and project dashboard are separate/deferred; this package focuses on the Assignment 2 code, data, analysis and documented evidence. The course guide is at https://adityadua.com/BDMA/assignments.html. This checklist follows the previously captured Assignment 2 rubric; the live guide could not be retrieved during this packaging pass.
+The one-page report is included above. The project dashboard is separate; this assignment contains the code, data, analysis and documented evidence. The course guide is at https://adityadua.com/BDMA/assignments.html. This checklist follows the previously captured Assignment 2 rubric; the live guide could not be retrieved during this packaging pass.
 
 AI disclosure: ChatGPT helped organize files, develop and review MongoDB queries, independently reconcile exports and write documentation. I will review and be able to explain the queries in my own words.
